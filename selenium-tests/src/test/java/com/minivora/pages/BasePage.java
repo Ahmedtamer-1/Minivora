@@ -2,6 +2,7 @@ package com.minivora.pages;
 
 import com.minivora.utils.Config;
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.Platform;
 import org.openqa.selenium.TimeoutException;
@@ -31,7 +32,19 @@ public abstract class BasePage {
 
     /** Waits until the element can be clicked (visible and enabled), then clicks it. */
     protected void click(By locator) {
-        wait.until(ExpectedConditions.elementToBeClickable(locator)).click();
+        WebElement element = wait.until(ExpectedConditions.elementToBeClickable(locator));
+        scrollIntoView(element);
+        element.click();
+    }
+
+    /**
+     * Scrolls the element to the middle of the screen, instantly. The storefront sets
+     * "scroll-behavior: smooth", so Selenium's own scroll is still animating when it clicks and
+     * the click lands on the wrong spot ("element click intercepted").
+     */
+    protected void scrollIntoView(WebElement element) {
+        ((JavascriptExecutor) driver).executeScript(
+                "arguments[0].scrollIntoView({block: 'center', behavior: 'instant'});", element);
     }
 
     /**

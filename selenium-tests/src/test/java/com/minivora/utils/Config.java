@@ -34,6 +34,11 @@ public final class Config {
         return Duration.ofSeconds(Long.parseLong(System.getProperty("timeoutSeconds", "10")));
     }
 
+    /** The seeded, published store the shopper tests buy from. */
+    public static String storeSubdomain() {
+        return System.getProperty("store", "demo");
+    }
+
     /** Seeded owner account created by {@code php artisan migrate --seed}. */
     public static String ownerEmail() {
         return System.getProperty("ownerEmail", "owner0@minivora.test");

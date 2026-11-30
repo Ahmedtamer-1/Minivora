@@ -8,14 +8,17 @@ Automated end-to-end tests for the Minivora e-commerce platform, written with **
 Each test opens a real Chrome browser, drives Minivora the way a person would, and checks the result with
 assertions. Page classes know *where things are* on a page; test classes say *what should happen*.
 
-| Requirement | Test | Status |
+| Requirement | Test class | Tests |
 |---|---|---|
-| Valid and invalid login | `LoginTest` (wrong password, unknown email, valid owner login) | Done |
-| Store sign-up (ported from `e2e/owner-create-store.spec.ts`) | `CreateStoreTest` | Done |
-| Product search and filter | | To do |
-| Add to cart and remove from cart | | To do |
-| Checkout flow | | To do |
-| Verify order confirmation | | To do |
+| Valid and invalid login | `LoginTest` | wrong password, unknown email, valid owner login |
+| Product search and filter | `ProductSearchTest` | search by name, search with no match, two price ranges, sort by price |
+| Add to cart and remove from cart | `CartTest` | add (header count + cart contents), remove two items until empty |
+| Checkout flow | `CheckoutTest` | missing details show errors, guest checkout with cash on delivery |
+| Verify order confirmation | `OrderConfirmationTest` | order number, customer name, items, total incl. shipping, COD instructions |
+| Store sign-up (ported from `e2e/owner-create-store.spec.ts`) | `CreateStoreTest` | create store, reach dashboard, shopper sees "Opening soon" |
+
+The full test report, with results, defects found and screenshots, is in
+[`report/Minivora-Selenium-Test-Report.pdf`](report/Minivora-Selenium-Test-Report.pdf).
 
 ## Project structure
 
@@ -26,15 +29,25 @@ selenium-tests/
     ├── resources/testng.xml                 The suite: which test classes run
     └── java/com/minivora/
         ├── pages/                           Page Object Model (POM) classes
-        │   ├── BasePage.java                Shared explicit-wait helpers
+        │   ├── BasePage.java                Shared explicit-wait, typing and clicking helpers
+        │   ├── LoginPage.java               "/login"
         │   ├── CreateStorePage.java         "/" — create account + store
         │   ├── DashboardPage.java           "/dashboard" — owner home
-        │   ├── LoginPage.java               "/login"
-        │   └── StorefrontPage.java          a store's public site, e.g. demo.localhost:8000
+        │   ├── StorefrontPage.java          a store's public site, e.g. demo.localhost:8000
+        │   ├── ShopPage.java                /en/shop and /en/search — search, filters, sort
+        │   ├── ProductPage.java             /en/products/{id} — add to cart
+        │   ├── CartPage.java                /en/cart — items, remove, checkout
+        │   ├── CheckoutPage.java            /en/checkout — guest checkout form
+        │   └── OrderConfirmationPage.java   /en/orders/{number}/thank-you
         ├── tests/                           Test classes
         │   ├── BaseTest.java                Setup (@BeforeMethod) and teardown (@AfterMethod)
-        │   ├── CreateStoreTest.java
-        │   └── LoginTest.java
+        │   ├── ShopperBaseTest.java         Helper that fills the cart like a shopper
+        │   ├── LoginTest.java
+        │   ├── ProductSearchTest.java
+        │   ├── CartTest.java
+        │   ├── CheckoutTest.java
+        │   ├── OrderConfirmationTest.java
+        │   └── CreateStoreTest.java
         └── utils/                           Helpers
             ├── Config.java                  URLs, timeouts, test account (overridable with -D…)
             ├── DriverManager.java           Creates and closes Chrome
@@ -69,7 +82,8 @@ You need **Java 17+**, **Maven**, **Google Chrome**, and Minivora running locall
 
    The app must answer at http://localhost:8000, and the seeded store at http://demo.localhost:8000.
 
-2. The tests sign in as the seeded owner `owner0@minivora.test` / `password`.
+2. The tests sign in as the seeded owner `owner0@minivora.test` / `password`, and shop on the seeded,
+   published store `demo` (8 products).
 
 ## How to run the tests
 
@@ -109,3 +123,7 @@ After a run, open:
   can make the sign-up test get "429 Too Many Requests".
 - **Account lockout.** Five wrong passwords lock an account for 15 minutes. `LoginTest` runs the invalid logins first
   and the valid login last, and a successful login resets the counter.
+- **Checkout total.** The checkout page's total and "Place order" button leave out shipping; the placed order adds the
+  governorate's fee. `OrderConfirmationTest` checks total = subtotal + shipping (see defect D-1 in the report).
+- **Clicks scroll first.** The storefront uses smooth scrolling, so `BasePage.click()` scrolls the element into view
+  instantly with JavaScript before clicking; otherwise Chrome reports "element click intercepted".
