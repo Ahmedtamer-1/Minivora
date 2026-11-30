@@ -1,0 +1,911 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="/home/user/report-branch/phpunit.xml" tests="328" assertions="4411" errors="0" failures="8" skipped="0" time="7.590847">
+    <testsuite name="Unit" tests="64" assertions="206" errors="0" failures="0" skipped="0" time="0.768534">
+      <testsuite name="Tests\Unit\Ai\FunctionRegistryTest" file="tests/Unit/Ai/FunctionRegistryTest.php" tests="4" assertions="18" errors="0" failures="0" skipped="0" time="0.190356">
+        <testcase name="FR-AI-06 modules register AI functions with a permission" file="tests/Unit/Ai/FunctionRegistryTest.php::FR-AI-06 modules register AI functions with a permission" class="Tests\Unit\Ai\FunctionRegistryTest" classname="Tests.Unit.Ai.FunctionRegistryTest" assertions="8" time="0.140793"/>
+        <testcase name="FR-AI-06 agents call functions with the asking user's permissions, in that user's store" file="tests/Unit/Ai/FunctionRegistryTest.php::FR-AI-06 agents call functions with the asking user's permissions, in that user's store" class="Tests\Unit\Ai\FunctionRegistryTest" classname="Tests.Unit.Ai.FunctionRegistryTest" assertions="6" time="0.028988"/>
+        <testcase name="FR-AI-06 a user outside the store, or an agent outside the scope, is refused" file="tests/Unit/Ai/FunctionRegistryTest.php::FR-AI-06 a user outside the store, or an agent outside the scope, is refused" class="Tests\Unit\Ai\FunctionRegistryTest" classname="Tests.Unit.Ai.FunctionRegistryTest" assertions="3" time="0.011463"/>
+        <testcase name="FR-AI-06 the functions visible to a user follow their role" file="tests/Unit/Ai/FunctionRegistryTest.php::FR-AI-06 the functions visible to a user follow their role" class="Tests\Unit\Ai\FunctionRegistryTest" classname="Tests.Unit.Ai.FunctionRegistryTest" assertions="1" time="0.009113"/>
+      </testsuite>
+      <testsuite name="Tests\Unit\Core\ActivityLogTest" file="tests/Unit/Core/ActivityLogTest.php" tests="3" assertions="9" errors="0" failures="0" skipped="0" time="0.031211">
+        <testcase name="FR-ACC-05 actions are logged with who did them, including AI agents" file="tests/Unit/Core/ActivityLogTest.php::FR-ACC-05 actions are logged with who did them, including AI agents" class="Tests\Unit\Core\ActivityLogTest" classname="Tests.Unit.Core.ActivityLogTest" assertions="3" time="0.009000"/>
+        <testcase name="NFR-SEC-10 the activity log is append-only" file="tests/Unit/Core/ActivityLogTest.php::NFR-SEC-10 the activity log is append-only" class="Tests\Unit\Core\ActivityLogTest" classname="Tests.Unit.Core.ActivityLogTest" assertions="2" time="0.009504"/>
+        <testcase name="NFR-SEC-10 the verify command reports edited and deleted entries" file="tests/Unit/Core/ActivityLogTest.php::NFR-SEC-10 the verify command reports edited and deleted entries" class="Tests\Unit\Core\ActivityLogTest" classname="Tests.Unit.Core.ActivityLogTest" assertions="4" time="0.012707"/>
+      </testsuite>
+      <testsuite name="Tests\Unit\Core\PermissionMatrixTest" file="tests/Unit/Core/PermissionMatrixTest.php" tests="16" assertions="64" errors="0" failures="0" skipped="0" time="0.135720">
+        <testsuite name="FR-ACC-03 the permission matrix matches SRS section 7.2" tests="16" assertions="64" errors="0" failures="0" skipped="0" time="0.135720">
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;design and publish&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;design and publish&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.006850"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;products manage&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;products manage&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.011420"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;products view&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;products view&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.008089"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;orders manage&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;orders manage&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.007246"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;orders view&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;orders view&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.008192"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;refunds manage&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;refunds manage&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.007676"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;refunds request&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;refunds request&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.007560"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;marketing&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;marketing&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.008048"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;ledger manage&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;ledger manage&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.007462"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;ledger view&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;ledger view&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.008162"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;budgets manage&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;budgets manage&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.007321"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;ask ai finance&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;ask ai finance&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.008076"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;approve ai&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;approve ai&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.016608"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;staff and roles&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;staff and roles&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.007468"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;settings&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;settings&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.008229"/>
+          <testcase name="FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;delete store&quot;&quot;" file="tests/Unit/Core/PermissionMatrixTest.php::FR-ACC-03 the permission matrix matches SRS section 7.2 with data set &quot;dataset &quot;delete store&quot;&quot;" class="Tests\Unit\Core\PermissionMatrixTest" classname="Tests.Unit.Core.PermissionMatrixTest" assertions="4" time="0.007312"/>
+        </testsuite>
+      </testsuite>
+      <testsuite name="Tests\Unit\Core\PiastersTest" file="tests/Unit/Core/PiastersTest.php" tests="3" assertions="9" errors="0" failures="0" skipped="0" time="0.024711">
+        <testcase name="money is integer piasters, parsed without floats" file="tests/Unit/Core/PiastersTest.php::money is integer piasters, parsed without floats" class="Tests\Unit\Core\PiastersTest" classname="Tests.Unit.Core.PiastersTest" assertions="6" time="0.008853"/>
+        <testcase name="invalid amounts are rejected" file="tests/Unit/Core/PiastersTest.php::invalid amounts are rejected" class="Tests\Unit\Core\PiastersTest" classname="Tests.Unit.Core.PiastersTest" assertions="1" time="0.007478"/>
+        <testcase name="NFR-USE-05 amounts show as EGP with Western digits in both languages" file="tests/Unit/Core/PiastersTest.php::NFR-USE-05 amounts show as EGP with Western digits in both languages" class="Tests\Unit\Core\PiastersTest" classname="Tests.Unit.Core.PiastersTest" assertions="2" time="0.008380"/>
+      </testsuite>
+      <testsuite name="Tests\Unit\Core\SetAiKeysTest" file="tests/Unit/Core/SetAiKeysTest.php" tests="6" assertions="16" errors="0" failures="0" skipped="0" time="0.053371">
+        <testcase name="the deploy writes AI keys into .env, replacing or adding lines" file="tests/Unit/Core/SetAiKeysTest.php::the deploy writes AI keys into .env, replacing or adding lines" class="Tests\Unit\Core\SetAiKeysTest" classname="Tests.Unit.Core.SetAiKeysTest" assertions="7" time="0.010721"/>
+        <testcase name="empty secrets never wipe a key that was set by hand" file="tests/Unit/Core/SetAiKeysTest.php::empty secrets never wipe a key that was set by hand" class="Tests\Unit\Core\SetAiKeysTest" classname="Tests.Unit.Core.SetAiKeysTest" assertions="1" time="0.008280"/>
+        <testcase name="only AI settings can be changed, and values cannot inject lines" file="tests/Unit/Core/SetAiKeysTest.php::only AI settings can be changed, and values cannot inject lines" class="Tests\Unit\Core\SetAiKeysTest" classname="Tests.Unit.Core.SetAiKeysTest" assertions="1" time="0.008926"/>
+        <testcase name="bad input fails without touching .env" file="tests/Unit/Core/SetAiKeysTest.php::bad input fails without touching .env" class="Tests\Unit\Core\SetAiKeysTest" classname="Tests.Unit.Core.SetAiKeysTest" assertions="2" time="0.007837"/>
+        <testcase name="the deploy sets the storefront mode, accepting only path or subdomain" file="tests/Unit/Core/SetAiKeysTest.php::the deploy sets the storefront mode, accepting only path or subdomain" class="Tests\Unit\Core\SetAiKeysTest" classname="Tests.Unit.Core.SetAiKeysTest" assertions="3" time="0.009216"/>
+        <testcase name="the deploy can switch email verification off, on or auto" file="tests/Unit/Core/SetAiKeysTest.php::the deploy can switch email verification off, on or auto" class="Tests\Unit\Core\SetAiKeysTest" classname="Tests.Unit.Core.SetAiKeysTest" assertions="2" time="0.008391"/>
+      </testsuite>
+      <testsuite name="Tests\Unit\Core\SubdomainServiceTest" file="tests/Unit/Core/SubdomainServiceTest.php" tests="18" assertions="22" errors="0" failures="0" skipped="0" time="0.159644">
+        <testsuite name="FR-ONB-02 names become valid addresses" tests="4" assertions="4" errors="0" failures="0" skipped="0" time="0.039013">
+          <testcase name="FR-ONB-02 names become valid addresses with data set &quot;('Brown Tote', 'brown-tote')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 names become valid addresses with data set &quot;('Brown Tote', 'brown-tote')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.014208"/>
+          <testcase name="FR-ONB-02 names become valid addresses with data set &quot;('  Adorna EG!! ', 'adorna-eg')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 names become valid addresses with data set &quot;('  Adorna EG!! ', 'adorna-eg')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.008179"/>
+          <testcase name="FR-ONB-02 names become valid addresses with data set &quot;('Café &amp; Co', 'cafe-co')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 names become valid addresses with data set &quot;('Café &amp; Co', 'cafe-co')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.008445"/>
+          <testcase name="FR-ONB-02 names become valid addresses with data set &quot;('UPPER--case', 'upper-case')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 names become valid addresses with data set &quot;('UPPER--case', 'upper-case')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.008181"/>
+        </testsuite>
+        <testsuite name="FR-ONB-02 reserved names are never available" tests="6" assertions="6" errors="0" failures="0" skipped="0" time="0.047580">
+          <testcase name="FR-ONB-02 reserved names are never available with data set &quot;('app')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 reserved names are never available with data set &quot;('app')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.007563"/>
+          <testcase name="FR-ONB-02 reserved names are never available with data set &quot;('api')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 reserved names are never available with data set &quot;('api')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.008298"/>
+          <testcase name="FR-ONB-02 reserved names are never available with data set &quot;('www')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 reserved names are never available with data set &quot;('www')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.007520"/>
+          <testcase name="FR-ONB-02 reserved names are never available with data set &quot;('mail')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 reserved names are never available with data set &quot;('mail')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.008328"/>
+          <testcase name="FR-ONB-02 reserved names are never available with data set &quot;('admin')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 reserved names are never available with data set &quot;('admin')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.007687"/>
+          <testcase name="FR-ONB-02 reserved names are never available with data set &quot;('status')&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 reserved names are never available with data set &quot;('status')&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.008184"/>
+        </testsuite>
+        <testcase name="FR-ONB-02 suggestions are available addresses" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 suggestions are available addresses" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="5" time="0.010174"/>
+        <testsuite name="FR-ONB-02 format rules" tests="7" assertions="7" errors="0" failures="0" skipped="0" time="0.062878">
+          <testcase name="FR-ONB-02 format rules with data set &quot;('ab', false)&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 format rules with data set &quot;('ab', false)&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.008378"/>
+          <testcase name="FR-ONB-02 format rules with data set &quot;('abc', true)&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 format rules with data set &quot;('abc', true)&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.007774"/>
+          <testcase name="FR-ONB-02 format rules with data set &quot;('-abc', false)&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 format rules with data set &quot;('-abc', false)&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.008168"/>
+          <testcase name="FR-ONB-02 format rules with data set &quot;('abc-', false)&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 format rules with data set &quot;('abc-', false)&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.007696"/>
+          <testcase name="FR-ONB-02 format rules with data set &quot;('a--b', false)&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 format rules with data set &quot;('a--b', false)&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.014489"/>
+          <testcase name="FR-ONB-02 format rules with data set &quot;('shop-2026', true)&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 format rules with data set &quot;('shop-2026', true)&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.008571"/>
+          <testcase name="FR-ONB-02 format rules with data set &quot;('aaaaaaaaaaaaaaaaaaaaaaaaaaaaa…aaaaaa', false)&quot;" file="tests/Unit/Core/SubdomainServiceTest.php::FR-ONB-02 format rules with data set &quot;('aaaaaaaaaaaaaaaaaaaaaaaaaaaaa…aaaaaa', false)&quot;" class="Tests\Unit\Core\SubdomainServiceTest" classname="Tests.Unit.Core.SubdomainServiceTest" assertions="1" time="0.007802"/>
+        </testsuite>
+      </testsuite>
+      <testsuite name="Tests\Unit\Ledger\BalancedEntryTest" file="tests/Unit/Ledger/BalancedEntryTest.php" tests="6" assertions="21" errors="0" failures="0" skipped="0" time="0.102225">
+        <testcase name="FR-LED-03 an unbalanced entry is refused and nothing is written" file="tests/Unit/Ledger/BalancedEntryTest.php::FR-LED-03 an unbalanced entry is refused and nothing is written" class="Tests\Unit\Ledger\BalancedEntryTest" classname="Tests.Unit.Ledger.BalancedEntryTest" assertions="2" time="0.020548"/>
+        <testcase name="FR-LED-03 one-line, two-sided and negative lines are refused" file="tests/Unit/Ledger/BalancedEntryTest.php::FR-LED-03 one-line, two-sided and negative lines are refused" class="Tests\Unit\Ledger\BalancedEntryTest" classname="Tests.Unit.Ledger.BalancedEntryTest" assertions="3" time="0.017913"/>
+        <testcase name="FR-LED-03 the model refuses an unbalanced header even outside the service" file="tests/Unit/Ledger/BalancedEntryTest.php::FR-LED-03 the model refuses an unbalanced header even outside the service" class="Tests\Unit\Ledger\BalancedEntryTest" classname="Tests.Unit.Ledger.BalancedEntryTest" assertions="1" time="0.010094"/>
+        <testcase name="a balanced entry is posted once per source key and reverses cleanly" file="tests/Unit/Ledger/BalancedEntryTest.php::a balanced entry is posted once per source key and reverses cleanly" class="Tests\Unit\Ledger\BalancedEntryTest" classname="Tests.Unit.Ledger.BalancedEntryTest" assertions="7" time="0.024323"/>
+        <testcase name="FR-LED-07 a closed month refuses manual entries; automatic ones move to an open day" file="tests/Unit/Ledger/BalancedEntryTest.php::FR-LED-07 a closed month refuses manual entries; automatic ones move to an open day" class="Tests\Unit\Ledger\BalancedEntryTest" classname="Tests.Unit.Ledger.BalancedEntryTest" assertions="2" time="0.020353"/>
+        <testcase name="exponential smoothing and break-even follow the documented formulas" file="tests/Unit/Ledger/BalancedEntryTest.php::exponential smoothing and break-even follow the documented formulas" class="Tests\Unit\Ledger\BalancedEntryTest" classname="Tests.Unit.Ledger.BalancedEntryTest" assertions="6" time="0.008994"/>
+      </testsuite>
+      <testsuite name="Tests\Unit\Ledger\PostingRulesTest" file="tests/Unit/Ledger/PostingRulesTest.php" tests="8" assertions="47" errors="0" failures="0" skipped="0" time="0.071296">
+        <testcase name="online payment debits gateway clearing, COD debits cash, InstaPay debits bank" file="tests/Unit/Ledger/PostingRulesTest.php::online payment debits gateway clearing, COD debits cash, InstaPay debits bank" class="Tests\Unit\Ledger\PostingRulesTest" classname="Tests.Unit.Ledger.PostingRulesTest" assertions="4" time="0.009041"/>
+        <testcase name="a sale balances and splits items, shipping and discount" file="tests/Unit/Ledger/PostingRulesTest.php::a sale balances and splits items, shipping and discount" class="Tests\Unit\Ledger\PostingRulesTest" classname="Tests.Unit.Ledger.PostingRulesTest" assertions="7" time="0.008863"/>
+        <testcase name="a VAT-registered sale carves 14% VAT out of the inclusive total" file="tests/Unit/Ledger/PostingRulesTest.php::a VAT-registered sale carves 14% VAT out of the inclusive total" class="Tests\Unit\Ledger\PostingRulesTest" classname="Tests.Unit.Ledger.PostingRulesTest" assertions="4" time="0.013463"/>
+        <testcase name="VAT larger than the item subtotal comes out of shipping, never below zero" file="tests/Unit/Ledger/PostingRulesTest.php::VAT larger than the item subtotal comes out of shipping, never below zero" class="Tests\Unit\Ledger\PostingRulesTest" classname="Tests.Unit.Ledger.PostingRulesTest" assertions="4" time="0.008855"/>
+        <testcase name="VAT rounding is half up and zero for zero amounts" file="tests/Unit/Ledger/PostingRulesTest.php::VAT rounding is half up and zero for zero amounts" class="Tests\Unit\Ledger\PostingRulesTest" classname="Tests.Unit.Ledger.PostingRulesTest" assertions="4" time="0.007166"/>
+        <testcase name="gateway fee is percent plus fixed, never more than the payment" file="tests/Unit/Ledger/PostingRulesTest.php::gateway fee is percent plus fixed, never more than the payment" class="Tests\Unit\Ledger\PostingRulesTest" classname="Tests.Unit.Ledger.PostingRulesTest" assertions="4" time="0.008269"/>
+        <testcase name="cost of goods, restock, refund, expense, bill payment and transfer all balance" file="tests/Unit/Ledger/PostingRulesTest.php::cost of goods, restock, refund, expense, bill payment and transfer all balance" class="Tests\Unit\Ledger\PostingRulesTest" classname="Tests.Unit.Ledger.PostingRulesTest" assertions="19" time="0.007603"/>
+        <testcase name="an unknown payment method is refused" file="tests/Unit/Ledger/PostingRulesTest.php::an unknown payment method is refused" class="Tests\Unit\Ledger\PostingRulesTest" classname="Tests.Unit.Ledger.PostingRulesTest" assertions="1" time="0.008037"/>
+      </testsuite>
+    </testsuite>
+    <testsuite name="Feature" tests="262" assertions="4051" errors="0" failures="8" skipped="0" time="6.732260">
+      <testsuite name="Tests\Feature\Accounts\AccountSettingsTest" file="tests/Feature/Accounts/AccountSettingsTest.php" tests="4" assertions="24" errors="0" failures="0" skipped="0" time="0.110915">
+        <testcase name="every member can open their own account settings" file="tests/Feature/Accounts/AccountSettingsTest.php::every member can open their own account settings" class="Tests\Feature\Accounts\AccountSettingsTest" classname="Tests.Feature.Accounts.AccountSettingsTest" assertions="11" time="0.036678"/>
+        <testcase name="changing name and language saves; changing email asks to verify again" file="tests/Feature/Accounts/AccountSettingsTest.php::changing name and language saves; changing email asks to verify again" class="Tests\Feature\Accounts\AccountSettingsTest" classname="Tests.Feature.Accounts.AccountSettingsTest" assertions="7" time="0.027276"/>
+        <testcase name="the email must not belong to someone else" file="tests/Feature/Accounts/AccountSettingsTest.php::the email must not belong to someone else" class="Tests\Feature\Accounts\AccountSettingsTest" classname="Tests.Feature.Accounts.AccountSettingsTest" assertions="2" time="0.015940"/>
+        <testcase name="changing the password needs the current one" file="tests/Feature/Accounts/AccountSettingsTest.php::changing the password needs the current one" class="Tests\Feature\Accounts\AccountSettingsTest" classname="Tests.Feature.Accounts.AccountSettingsTest" assertions="4" time="0.031022"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Accounts\LoginTest" file="tests/Feature/Accounts/LoginTest.php" tests="4" assertions="31" errors="0" failures="0" skipped="0" time="1.077561">
+        <testcase name="NFR-SEC-02 users sign in with email and password; passwords are hashed" file="tests/Feature/Accounts/LoginTest.php::NFR-SEC-02 users sign in with email and password; passwords are hashed" class="Tests\Feature\Accounts\LoginTest" classname="Tests.Feature.Accounts.LoginTest" assertions="7" time="0.014757"/>
+        <testcase name="NFR-SEC-02 sign-in locks for 15 minutes after 5 failures per account and IP" file="tests/Feature/Accounts/LoginTest.php::NFR-SEC-02 sign-in locks for 15 minutes after 5 failures per account and IP" class="Tests\Feature\Accounts\LoginTest" classname="Tests.Feature.Accounts.LoginTest" assertions="15" time="1.034991"/>
+        <testcase name="NFR-SEC-01 pages send security headers" file="tests/Feature/Accounts/LoginTest.php::NFR-SEC-01 pages send security headers" class="Tests\Feature\Accounts\LoginTest" classname="Tests.Feature.Accounts.LoginTest" assertions="6" time="0.014414"/>
+        <testcase name="FR-ONB-07 the emailed link verifies the address even when signed out" file="tests/Feature/Accounts/LoginTest.php::FR-ONB-07 the emailed link verifies the address even when signed out" class="Tests\Feature\Accounts\LoginTest" classname="Tests.Feature.Accounts.LoginTest" assertions="3" time="0.013400"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Accounts\MembersTest" file="tests/Feature/Accounts/MembersTest.php" tests="8" assertions="67" errors="0" failures="0" skipped="0" time="0.209373">
+        <testcase name="FR-ACC-04 owners invite staff by email with a role; a new person joins by setting a password" file="tests/Feature/Accounts/MembersTest.php::FR-ACC-04 owners invite staff by email with a role; a new person joins by setting a password" class="Tests\Feature\Accounts\MembersTest" classname="Tests.Feature.Accounts.MembersTest" assertions="31" time="0.039845"/>
+        <testcase name="FR-ACC-04 an existing user accepts an invitation after signing in" file="tests/Feature/Accounts/MembersTest.php::FR-ACC-04 an existing user accepts an invitation after signing in" class="Tests\Feature\Accounts\MembersTest" classname="Tests.Feature.Accounts.MembersTest" assertions="5" time="0.019213"/>
+        <testcase name="FR-ACC-04 owners change roles and revoke access, and a store keeps its last owner" file="tests/Feature/Accounts/MembersTest.php::FR-ACC-04 owners change roles and revoke access, and a store keeps its last owner" class="Tests\Feature\Accounts\MembersTest" classname="Tests.Feature.Accounts.MembersTest" assertions="10" time="0.027044"/>
+        <testcase name="FR-ACC-04 owners cannot touch members of another store" file="tests/Feature/Accounts/MembersTest.php::FR-ACC-04 owners cannot touch members of another store" class="Tests\Feature\Accounts\MembersTest" classname="Tests.Feature.Accounts.MembersTest" assertions="2" time="0.015007"/>
+        <testsuite name="FR-ACC-03 only owners manage staff, settings and the activity log" tests="3" assertions="15" errors="0" failures="0" skipped="0" time="0.086341">
+          <testcase name="FR-ACC-03 only owners manage staff, settings and the activity log with data set &quot;(App\Core\Permissions\Role Enum (Manager, 'manager'))&quot;" file="tests/Feature/Accounts/MembersTest.php::FR-ACC-03 only owners manage staff, settings and the activity log with data set &quot;(App\Core\Permissions\Role Enum (Manager, 'manager'))&quot;" class="Tests\Feature\Accounts\MembersTest" classname="Tests.Feature.Accounts.MembersTest" assertions="5" time="0.030640"/>
+          <testcase name="FR-ACC-03 only owners manage staff, settings and the activity log with data set &quot;(App\Core\Permissions\Role Enum (Accountant, 'accountant'))&quot;" file="tests/Feature/Accounts/MembersTest.php::FR-ACC-03 only owners manage staff, settings and the activity log with data set &quot;(App\Core\Permissions\Role Enum (Accountant, 'accountant'))&quot;" class="Tests\Feature\Accounts\MembersTest" classname="Tests.Feature.Accounts.MembersTest" assertions="5" time="0.028817"/>
+          <testcase name="FR-ACC-03 only owners manage staff, settings and the activity log with data set &quot;(App\Core\Permissions\Role Enum (Staff, 'staff'))&quot;" file="tests/Feature/Accounts/MembersTest.php::FR-ACC-03 only owners manage staff, settings and the activity log with data set &quot;(App\Core\Permissions\Role Enum (Staff, 'staff'))&quot;" class="Tests\Feature\Accounts\MembersTest" classname="Tests.Feature.Accounts.MembersTest" assertions="5" time="0.026884"/>
+        </testsuite>
+        <testcase name="FR-ACC-03 staff and accountants cannot publish; managers can" file="tests/Feature/Accounts/MembersTest.php::FR-ACC-03 staff and accountants cannot publish; managers can" class="Tests\Feature\Accounts\MembersTest" classname="Tests.Feature.Accounts.MembersTest" assertions="4" time="0.021923"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Accounts\TwoFactorAndPrivacyTest" file="tests/Feature/Accounts/TwoFactorAndPrivacyTest.php" tests="7" assertions="103" errors="0" failures="0" skipped="0" time="0.144621">
+        <testsuite name="FR-ACC-06: owner and manager can setup, confirm, and disable TOTP 2FA with audit logs" tests="2" assertions="58" errors="0" failures="0" skipped="0" time="0.062227">
+          <testcase name="FR-ACC-06: owner and manager can setup, confirm, and disable TOTP 2FA with audit logs with data set &quot;dataset &quot;owner&quot;&quot;" file="tests/Feature/Accounts/TwoFactorAndPrivacyTest.php::FR-ACC-06: owner and manager can setup, confirm, and disable TOTP 2FA with audit logs with data set &quot;dataset &quot;owner&quot;&quot;" class="Tests\Feature\Accounts\TwoFactorAndPrivacyTest" classname="Tests.Feature.Accounts.TwoFactorAndPrivacyTest" assertions="29" time="0.035258"/>
+          <testcase name="FR-ACC-06: owner and manager can setup, confirm, and disable TOTP 2FA with audit logs with data set &quot;dataset &quot;manager&quot;&quot;" file="tests/Feature/Accounts/TwoFactorAndPrivacyTest.php::FR-ACC-06: owner and manager can setup, confirm, and disable TOTP 2FA with audit logs with data set &quot;dataset &quot;manager&quot;&quot;" class="Tests\Feature\Accounts\TwoFactorAndPrivacyTest" classname="Tests.Feature.Accounts.TwoFactorAndPrivacyTest" assertions="29" time="0.026970"/>
+        </testsuite>
+        <testcase name="FR-ACC-06: non-JSON 2FA setup redirects back with flash data" file="tests/Feature/Accounts/TwoFactorAndPrivacyTest.php::FR-ACC-06: non-JSON 2FA setup redirects back with flash data" class="Tests\Feature\Accounts\TwoFactorAndPrivacyTest" classname="Tests.Feature.Accounts.TwoFactorAndPrivacyTest" assertions="5" time="0.012280"/>
+        <testsuite name="FR-ACC-06: staff and accountant receive 403 on all 2FA endpoints" tests="2" assertions="6" errors="0" failures="0" skipped="0" time="0.034622">
+          <testcase name="FR-ACC-06: staff and accountant receive 403 on all 2FA endpoints with data set &quot;dataset &quot;staff&quot;&quot;" file="tests/Feature/Accounts/TwoFactorAndPrivacyTest.php::FR-ACC-06: staff and accountant receive 403 on all 2FA endpoints with data set &quot;dataset &quot;staff&quot;&quot;" class="Tests\Feature\Accounts\TwoFactorAndPrivacyTest" classname="Tests.Feature.Accounts.TwoFactorAndPrivacyTest" assertions="3" time="0.017252"/>
+          <testcase name="FR-ACC-06: staff and accountant receive 403 on all 2FA endpoints with data set &quot;dataset &quot;accountant&quot;&quot;" file="tests/Feature/Accounts/TwoFactorAndPrivacyTest.php::FR-ACC-06: staff and accountant receive 403 on all 2FA endpoints with data set &quot;dataset &quot;accountant&quot;&quot;" class="Tests\Feature\Accounts\TwoFactorAndPrivacyTest" classname="Tests.Feature.Accounts.TwoFactorAndPrivacyTest" assertions="3" time="0.017370"/>
+        </testsuite>
+        <testcase name="FR-ACC-09: any signed-in user can download their PDPL data export without exposing secrets" file="tests/Feature/Accounts/TwoFactorAndPrivacyTest.php::FR-ACC-09: any signed-in user can download their PDPL data export without exposing secrets" class="Tests\Feature\Accounts\TwoFactorAndPrivacyTest" classname="Tests.Feature.Accounts.TwoFactorAndPrivacyTest" assertions="23" time="0.015108"/>
+        <testcase name="FR-ACC-09: any signed-in user can submit a 30-day account deletion request with password confirmation" file="tests/Feature/Accounts/TwoFactorAndPrivacyTest.php::FR-ACC-09: any signed-in user can submit a 30-day account deletion request with password confirmation" class="Tests\Feature\Accounts\TwoFactorAndPrivacyTest" classname="Tests.Feature.Accounts.TwoFactorAndPrivacyTest" assertions="11" time="0.020383"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Ai\AiTeamAndProactiveTest" file="tests/Feature/Ai/AiTeamAndProactiveTest.php" tests="8" assertions="1148" errors="0" failures="0" skipped="0" time="0.134234">
+        <testcase name="FR-AI-05 all 9 executive agent descriptors are defined with distinct roles and domains" file="tests/Feature/Ai/AiTeamAndProactiveTest.php::FR-AI-05 all 9 executive agent descriptors are defined with distinct roles and domains" class="Tests\Feature\Ai\AiTeamAndProactiveTest" classname="Tests.Feature.Ai.AiTeamAndProactiveTest" assertions="37" time="0.012731"/>
+        <testcase name="FR-AI-01 FR-AI-02 FR-AI-03 FR-AI-04 QuestionRouter maps Arabic/English questions with period and source and suggests on unknown" file="tests/Feature/Ai/AiTeamAndProactiveTest.php::FR-AI-01 FR-AI-02 FR-AI-03 FR-AI-04 QuestionRouter maps Arabic/English questions with period and source and suggests on unknown" class="Tests\Feature\Ai\AiTeamAndProactiveTest" classname="Tests.Feature.Ai.AiTeamAndProactiveTest" assertions="19" time="0.008740"/>
+        <testcase name="NFR-PRV-01 V-17 PiiMasker strips Egyptian phones, emails, cards, and national IDs across 100 sample prompts with 0 PII leaked" file="tests/Feature/Ai/AiTeamAndProactiveTest.php::NFR-PRV-01 V-17 PiiMasker strips Egyptian phones, emails, cards, and national IDs across 100 sample prompts with 0 PII leaked" class="Tests\Feature\Ai\AiTeamAndProactiveTest" classname="Tests.Feature.Ai.AiTeamAndProactiveTest" assertions="1000" time="0.012329"/>
+        <testcase name="FR-AI-11 NFR-REL-02 V-14 KeyRotator fails over across providers and throws AiUnavailableException while storefront and dashboard stay live" file="tests/Feature/Ai/AiTeamAndProactiveTest.php::FR-AI-11 NFR-REL-02 V-14 KeyRotator fails over across providers and throws AiUnavailableException while storefront and dashboard stay live" class="Tests\Feature\Ai\AiTeamAndProactiveTest" classname="Tests.Feature.Ai.AiTeamAndProactiveTest" assertions="7" time="0.029743"/>
+        <testcase name="FR-AI-07 FR-AI-10 NFR-AIQ-08 V-15 every act-level function is refused without approval, logged, and role-gated" file="tests/Feature/Ai/AiTeamAndProactiveTest.php::FR-AI-07 FR-AI-10 NFR-AIQ-08 V-15 every act-level function is refused without approval, logged, and role-gated" class="Tests\Feature\Ai\AiTeamAndProactiveTest" classname="Tests.Feature.Ai.AiTeamAndProactiveTest" assertions="50" time="0.023811"/>
+        <testcase name="FR-PRO-01 FR-PRO-02 FR-PRO-03 FR-AI-09 hourly, daily, weekly, and event-triggered checks create grounded Insight cards" file="tests/Feature/Ai/AiTeamAndProactiveTest.php::FR-PRO-01 FR-PRO-02 FR-PRO-03 FR-AI-09 hourly, daily, weekly, and event-triggered checks create grounded Insight cards" class="Tests\Feature\Ai\AiTeamAndProactiveTest" classname="Tests.Feature.Ai.AiTeamAndProactiveTest" assertions="10" time="0.017325"/>
+        <testcase name="FR-PRO-04 FR-PRO-05 FR-PRO-06 FR-PRO-09 FeedRanker enforces daily cap and quiet hours with urgent bypass, InsightController acts, and MorningBrief compiles" file="tests/Feature/Ai/AiTeamAndProactiveTest.php::FR-PRO-04 FR-PRO-05 FR-PRO-06 FR-PRO-09 FeedRanker enforces daily cap and quiet hours with urgent bypass, InsightController acts, and MorningBrief compiles" class="Tests\Feature\Ai\AiTeamAndProactiveTest" classname="Tests.Feature.Ai.AiTeamAndProactiveTest" assertions="15" time="0.021209"/>
+        <testcase name="NFR-AIQ-01 V-09 EvalRunner achieves &gt;=85% routing accuracy, 100% exact figures, and interpretation on all 50 questions" file="tests/Feature/Ai/AiTeamAndProactiveTest.php::NFR-AIQ-01 V-09 EvalRunner achieves &gt;=85% routing accuracy, 100% exact figures, and interpretation on all 50 questions" class="Tests\Feature\Ai\AiTeamAndProactiveTest" classname="Tests.Feature.Ai.AiTeamAndProactiveTest" assertions="10" time="0.008345"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Ai\ChatTest" file="tests/Feature/Ai/ChatTest.php" tests="10" assertions="47" errors="0" failures="0" skipped="0" time="0.278941">
+        <testcase name="the AI page opens inside the selected store" file="tests/Feature/Ai/ChatTest.php::the AI page opens inside the selected store" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="14" time="0.021293"/>
+        <testcase name="without model keys the assistant answers from store data" file="tests/Feature/Ai/ChatTest.php::without model keys the assistant answers from store data" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="7" time="0.033138"/>
+        <testcase name="FR-AI-03 sales answers come from the ledger with their period; others never get numbers" file="tests/Feature/Ai/ChatTest.php::FR-AI-03 sales answers come from the ledger with their period; others never get numbers" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="8" time="0.027786"/>
+        <testcase name="&quot;add …&quot; offers a product draft only to members who can manage products" file="tests/Feature/Ai/ChatTest.php::&quot;add …&quot; offers a product draft only to members who can manage products" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="3" time="0.038297"/>
+        <testcase name="with a key the model phrases the reply from the store facts" file="tests/Feature/Ai/ChatTest.php::with a key the model phrases the reply from the store facts" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="4" time="0.036259"/>
+        <testcase name="a failing model falls back to built-in replies" file="tests/Feature/Ai/ChatTest.php::a failing model falls back to built-in replies" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="2" time="0.025123"/>
+        <testcase name="questions are capped per store per day" file="tests/Feature/Ai/ChatTest.php::questions are capped per store per day" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="3" time="0.033399"/>
+        <testcase name="guests cannot use the assistant" file="tests/Feature/Ai/ChatTest.php::guests cannot use the assistant" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="1" time="0.008389"/>
+        <testcase name="FR-AI-11 a retired or paid model is swapped for a free one the key can use" file="tests/Feature/Ai/ChatTest.php::FR-AI-11 a retired or paid model is swapped for a free one the key can use" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="3" time="0.030943"/>
+        <testcase name="FR-AI-11 a bad key is not treated as a model problem" file="tests/Feature/Ai/ChatTest.php::FR-AI-11 a bad key is not treated as a model problem" class="Tests\Feature\Ai\ChatTest" classname="Tests.Feature.Ai.ChatTest" assertions="2" time="0.024316"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Analytics\AnalyticsAndMarketingTest" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php" tests="11" assertions="101" errors="0" failures="0" skipped="0" time="0.127831">
+        <testcase name="FR-ANA-01 FR-ANA-06 records page views and sessions only when consent is granted" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-ANA-01 FR-ANA-06 records page views and sessions only when consent is granted" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="11" time="0.010739"/>
+        <testcase name="FR-ANA-02 computes visitors, orders, revenue, conversion rate, AOV, and returning buyer rate" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-ANA-02 computes visitors, orders, revenue, conversion rate, AOV, and returning buyer rate" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="7" time="0.014397"/>
+        <testcase name="FR-ANA-04 ranks products by views, cart adds, and units sold and flags sold_out_wanted" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-ANA-04 ranks products by views, cart adds, and units sold and flags sold_out_wanted" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="10" time="0.011174"/>
+        <testcase name="FR-MKT-01 lists open abandoned checkouts and generates localized WhatsApp recovery URLs" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-MKT-01 lists open abandoned checkouts and generates localized WhatsApp recovery URLs" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="7" time="0.008872"/>
+        <testcase name="FR-MKT-03 manages per-store pixel IDs via PixelService and PixelController" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-MKT-03 manages per-store pixel IDs via PixelService and PixelController" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="6" time="0.009303"/>
+        <testcase name="FR-MKT-04 builds hashed CAPI event payload with deterministic browser/server deduplication key" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-MKT-04 builds hashed CAPI event payload with deterministic browser/server deduplication key" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="9" time="0.006957"/>
+        <testcase name="FR-MKT-05 subscribes newsletter emails idempotently and exports UTF-8 BOM CSV" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-MKT-05 subscribes newsletter emails idempotently and exports UTF-8 BOM CSV" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="6" time="0.009070"/>
+        <testcase name="FR-MI-02 FR-MI-03 connects read-only Meta ad account and imports daily campaign metrics" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-MI-02 FR-MI-03 connects read-only Meta ad account and imports daily campaign metrics" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="6" time="0.010862"/>
+        <testcase name="FR-MI-04 FR-MI-05 FR-MI-06 computes store-verified profit/ROAS and enforces ordered Pause, Fix, Scale, Keep verdicts" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-MI-04 FR-MI-05 FR-MI-06 computes store-verified profit/ROAS and enforces ordered Pause, Fix, Scale, Keep verdicts" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="20" time="0.025784"/>
+        <testcase name="FR-MI-07 FR-MI-08 builds code-computed campaign proposal awaiting owner approval" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-MI-07 FR-MI-08 builds code-computed campaign proposal awaiting owner approval" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="9" time="0.008568"/>
+        <testcase name="FR-MI-01 read-only AnalyticsFunctions, MarketingFunctions, and AdSpendController work end-to-end" file="tests/Feature/Analytics/AnalyticsAndMarketingTest.php::FR-MI-01 read-only AnalyticsFunctions, MarketingFunctions, and AdSpendController work end-to-end" class="Tests\Feature\Analytics\AnalyticsAndMarketingTest" classname="Tests.Feature.Analytics.AnalyticsAndMarketingTest" assertions="10" time="0.012105"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Builder\BuilderTest" file="tests/Feature/Builder/BuilderTest.php" tests="9" assertions="179" errors="0" failures="0" skipped="0" time="0.156862">
+        <testcase name="FR-BLD-01 section registry defines all 15 SRS section types with defaults and validation" file="tests/Feature/Builder/BuilderTest.php::FR-BLD-01 section registry defines all 15 SRS section types with defaults and validation" class="Tests\Feature\Builder\BuilderTest" classname="Tests.Feature.Builder.BuilderTest" assertions="49" time="0.007471"/>
+        <testcase name="FR-BLD-02 page builder adds, updates, toggles visibility, reorders, and deletes sections" file="tests/Feature/Builder/BuilderTest.php::FR-BLD-02 page builder adds, updates, toggles visibility, reorders, and deletes sections" class="Tests\Feature\Builder\BuilderTest" classname="Tests.Feature.Builder.BuilderTest" assertions="15" time="0.016816"/>
+        <testcase name="FR-BLD-03 theme service manages defaults, updates, CSS variables, and validation" file="tests/Feature/Builder/BuilderTest.php::FR-BLD-03 theme service manages defaults, updates, CSS variables, and validation" class="Tests\Feature\Builder\BuilderTest" classname="Tests.Feature.Builder.BuilderTest" assertions="17" time="0.010376"/>
+        <testcase name="FR-BLD-04 media service stores files with AR/EN alt text and supports bulk delete" file="tests/Feature/Builder/BuilderTest.php::FR-BLD-04 media service stores files with AR/EN alt text and supports bulk delete" class="Tests\Feature\Builder\BuilderTest" classname="Tests.Feature.Builder.BuilderTest" assertions="12" time="0.026297"/>
+        <testcase name="FR-BLD-05 computePriceFromMargin enforces pure-code half-up formula and refuses invalid margins" file="tests/Feature/Builder/BuilderTest.php::FR-BLD-05 computePriceFromMargin enforces pure-code half-up formula and refuses invalid margins" class="Tests\Feature\Builder\BuilderTest" classname="Tests.Feature.Builder.BuilderTest" assertions="8" time="0.007003"/>
+        <testcase name="FR-BLD-05 FR-BLD-06 AI draft creates draft homepage, theme, and code-priced draft products without auto-publishing" file="tests/Feature/Builder/BuilderTest.php::FR-BLD-05 FR-BLD-06 AI draft creates draft homepage, theme, and code-priced draft products without auto-publishing" class="Tests\Feature\Builder\BuilderTest" classname="Tests.Feature.Builder.BuilderTest" assertions="19" time="0.017197"/>
+        <testcase name="FR-BLD-07 publishing creates sequential version snapshots and restoreVersion rolls back sections" file="tests/Feature/Builder/BuilderTest.php::FR-BLD-07 publishing creates sequential version snapshots and restoreVersion rolls back sections" class="Tests\Feature\Builder\BuilderTest" classname="Tests.Feature.Builder.BuilderTest" assertions="10" time="0.017085"/>
+        <testcase name="FR-BLD-08 starter templates support fashion, food, handmade, and electronics" file="tests/Feature/Builder/BuilderTest.php::FR-BLD-08 starter templates support fashion, food, handmade, and electronics" class="Tests\Feature\Builder\BuilderTest" classname="Tests.Feature.Builder.BuilderTest" assertions="40" time="0.032528"/>
+        <testcase name="FR-BLD-02 FR-BLD-03 FR-BLD-04 builder controllers handle page, theme, and media requests" file="tests/Feature/Builder/BuilderTest.php::FR-BLD-02 FR-BLD-03 FR-BLD-04 builder controllers handle page, theme, and media requests" class="Tests\Feature\Builder\BuilderTest" classname="Tests.Feature.Builder.BuilderTest" assertions="9" time="0.022088"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Builder\StorefrontBuilderTest" file="tests/Feature/Builder/StorefrontBuilderTest.php" tests="11" assertions="106" errors="0" failures="0" skipped="0" time="0.270788">
+        <testcase name="FR-BLD-01 every section type has a storefront view that renders with defaults" file="tests/Feature/Builder/StorefrontBuilderTest.php::FR-BLD-01 every section type has a storefront view that renders with defaults" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="33" time="0.036495"/>
+        <testcase name="FR-BLD-06 FR-BLD-07 shoppers see only the published version, drafts stay private" file="tests/Feature/Builder/StorefrontBuilderTest.php::FR-BLD-06 FR-BLD-07 shoppers see only the published version, drafts stay private" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="6" time="0.031211"/>
+        <testcase name="FR-BLD-02 the editor saves a whole page, keeps ids, deletes removed sections and rejects misplaced types" file="tests/Feature/Builder/StorefrontBuilderTest.php::FR-BLD-02 the editor saves a whole page, keeps ids, deletes removed sections and rejects misplaced types" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="6" time="0.022686"/>
+        <testcase name="FR-BLD-02 live preview renders one section from unsaved settings with scoped custom CSS" file="tests/Feature/Builder/StorefrontBuilderTest.php::FR-BLD-02 live preview renders one section from unsaved settings with scoped custom CSS" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="7" time="0.020602"/>
+        <testcase name="storefront shop, category, product and custom pages render live products only" file="tests/Feature/Builder/StorefrontBuilderTest.php::storefront shop, category, product and custom pages render live products only" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="12" time="0.038064"/>
+        <testcase name="the header and footer groups are created once and render on every page" file="tests/Feature/Builder/StorefrontBuilderTest.php::the header and footer groups are created once and render on every page" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="5" time="0.021011"/>
+        <testcase name="path mode serves stores at /s/&lt;store&gt; without wildcard subdomains" file="tests/Feature/Builder/StorefrontBuilderTest.php::path mode serves stores at /s/&lt;store&gt; without wildcard subdomains" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="7" time="0.018975"/>
+        <testcase name="sanitizers strip script vectors but keep safe markup" file="tests/Feature/Builder/StorefrontBuilderTest.php::sanitizers strip script vectors but keep safe markup" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="12" time="0.007311"/>
+        <testcase name="inline-edit markers appear in the editor preview only, never on the live store" file="tests/Feature/Builder/StorefrontBuilderTest.php::inline-edit markers appear in the editor preview only, never on the live store" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="5" time="0.022103"/>
+        <testcase name="the Preview button shows the draft like a shopper would: no editing tools, hidden sections hidden" file="tests/Feature/Builder/StorefrontBuilderTest.php::the Preview button shows the draft like a shopper would: no editing tools, hidden sections hidden" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="9" time="0.033736"/>
+        <testcase name="several sections render in one request for in-place preview updates" file="tests/Feature/Builder/StorefrontBuilderTest.php::several sections render in one request for in-place preview updates" class="Tests\Feature\Builder\StorefrontBuilderTest" classname="Tests.Feature.Builder.StorefrontBuilderTest" assertions="4" time="0.018595"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Cart\CartTest" file="tests/Feature/Cart/CartTest.php" tests="8" assertions="103" errors="0" failures="0" skipped="0" time="0.142361">
+        <testcase name="FR-CRT-01 guest cart persists by session and user cart persists by account" file="tests/Feature/Cart/CartTest.php::FR-CRT-01 guest cart persists by session and user cart persists by account" class="Tests\Feature\Cart\CartTest" classname="Tests.Feature.Cart.CartTest" assertions="5" time="0.015836"/>
+        <testcase name="FR-CRT-01 guest cart merges into user cart on login capped at stock and deletes guest cart" file="tests/Feature/Cart/CartTest.php::FR-CRT-01 guest cart merges into user cart on login capped at stock and deletes guest cart" class="Tests\Feature\Cart\CartTest" classname="Tests.Feature.Cart.CartTest" assertions="5" time="0.018625"/>
+        <testcase name="FR-CRT-02 add, quantity change, and remove each log an accurate CartEvent" file="tests/Feature/Cart/CartTest.php::FR-CRT-02 add, quantity change, and remove each log an accurate CartEvent" class="Tests\Feature\Cart\CartTest" classname="Tests.Feature.Cart.CartTest" assertions="17" time="0.015703"/>
+        <testcase name="FR-CRT-02 updating quantity to zero removes the item and logs a remove event" file="tests/Feature/Cart/CartTest.php::FR-CRT-02 updating quantity to zero removes the item and logs a remove event" class="Tests\Feature\Cart\CartTest" classname="Tests.Feature.Cart.CartTest" assertions="4" time="0.015417"/>
+        <testcase name="FR-CRT-03 out-of-stock, exceeding-stock, and non-live adds are refused" file="tests/Feature/Cart/CartTest.php::FR-CRT-03 out-of-stock, exceeding-stock, and non-live adds are refused" class="Tests\Feature\Cart\CartTest" classname="Tests.Feature.Cart.CartTest" assertions="5" time="0.014345"/>
+        <testcase name="FR-CRT-03 reconcile adjusts reduced stock, removes sold-out and unpublished items, and updates changed prices with notices" file="tests/Feature/Cart/CartTest.php::FR-CRT-03 reconcile adjusts reduced stock, removes sold-out and unpublished items, and updates changed prices with notices" class="Tests\Feature\Cart\CartTest" classname="Tests.Feature.Cart.CartTest" assertions="45" time="0.019026"/>
+        <testcase name="FR-CRT-04 summary computes subtotal, shipping estimate from ShippingZone, free shipping remaining, and total" file="tests/Feature/Cart/CartTest.php::FR-CRT-04 summary computes subtotal, shipping estimate from ShippingZone, free shipping remaining, and total" class="Tests\Feature\Cart\CartTest" classname="Tests.Feature.Cart.CartTest" assertions="11" time="0.021891"/>
+        <testcase name="FR-CRT-02 AddToCartData and CartController handle show, store, update, and destroy" file="tests/Feature/Cart/CartTest.php::FR-CRT-02 AddToCartData and CartController handle show, store, update, and destroy" class="Tests\Feature\Cart\CartTest" classname="Tests.Feature.Cart.CartTest" assertions="11" time="0.021518"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Catalog\CatalogWave1Test" file="tests/Feature/Catalog/CatalogWave1Test.php" tests="10" assertions="60" errors="0" failures="0" skipped="0" time="0.154995">
+        <testcase name="FR-CAT-02 variants sync parent product stock and adjustStock updates variant and parent" file="tests/Feature/Catalog/CatalogWave1Test.php::FR-CAT-02 variants sync parent product stock and adjustStock updates variant and parent" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="7" time="0.013447"/>
+        <testcase name="FR-CAT-17 adjustStock dispatches StockBelowReorder when stock reaches or drops below threshold" file="tests/Feature/Catalog/CatalogWave1Test.php::FR-CAT-17 adjustStock dispatches StockBelowReorder when stock reaches or drops below threshold" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="5" time="0.012375"/>
+        <testcase name="FR-CAT-03 categories can be created, listed, updated, reordered, and deleted" file="tests/Feature/Catalog/CatalogWave1Test.php::FR-CAT-03 categories can be created, listed, updated, reordered, and deleted" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="8" time="0.022862"/>
+        <testcase name="FR-CAT-04 shopQuery filters by category, price range, stock and sorts active products" file="tests/Feature/Catalog/CatalogWave1Test.php::FR-CAT-04 shopQuery filters by category, price range, stock and sorts active products" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="5" time="0.013924"/>
+        <testcase name="FR-CAT-05 Arabic normalization and live search suggestions match normalized forms" file="tests/Feature/Catalog/CatalogWave1Test.php::FR-CAT-05 Arabic normalization and live search suggestions match normalized forms" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="8" time="0.011318"/>
+        <testcase name="FR-CAT-07 relatedProducts returns up to 4 active products in the same category ordered by sold_count desc" file="tests/Feature/Catalog/CatalogWave1Test.php::FR-CAT-07 relatedProducts returns up to 4 active products in the same category ordered by sold_count desc" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="3" time="0.013089"/>
+        <testcase name="FR-CAT-10 and FR-CAT-18 reviews require a delivered order and remain hidden until approved" file="tests/Feature/Catalog/CatalogWave1Test.php::FR-CAT-10 and FR-CAT-18 reviews require a delivered order and remain hidden until approved" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="9" time="0.019936"/>
+        <testcase name="FR-CAT-11 static pages can be upserted for allowed slugs and reject unknown slugs" file="tests/Feature/Catalog/CatalogWave1Test.php::FR-CAT-11 static pages can be upserted for allowed slugs and reject unknown slugs" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="7" time="0.015359"/>
+        <testcase name="FR-CAT-13 contact message inbox lists messages with unread count and marks them read" file="tests/Feature/Catalog/CatalogWave1Test.php::FR-CAT-13 contact message inbox lists messages with unread count and marks them read" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="4" time="0.014202"/>
+        <testcase name="wishlists support both authenticated users and guest sessions within store scope" file="tests/Feature/Catalog/CatalogWave1Test.php::wishlists support both authenticated users and guest sessions within store scope" class="Tests\Feature\Catalog\CatalogWave1Test" classname="Tests.Feature.Catalog.CatalogWave1Test" assertions="4" time="0.018483"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Catalog\ProductOptionsTest" file="tests/Feature/Catalog/ProductOptionsTest.php" tests="3" assertions="41" errors="0" failures="0" skipped="0" time="0.111443">
+        <testcase name="FR-CAT-02 sizes and colours become variants; product stock is their total; ids stay stable" file="tests/Feature/Catalog/ProductOptionsTest.php::FR-CAT-02 sizes and colours become variants; product stock is their total; ids stay stable" class="Tests\Feature\Catalog\ProductOptionsTest" classname="Tests.Feature.Catalog.ProductOptionsTest" assertions="22" time="0.041070"/>
+        <testcase name="a typed category links the product to that category (matching names, or creating it)" file="tests/Feature/Catalog/ProductOptionsTest.php::a typed category links the product to that category (matching names, or creating it)" class="Tests\Feature\Catalog\ProductOptionsTest" classname="Tests.Feature.Catalog.ProductOptionsTest" assertions="6" time="0.029443"/>
+        <testcase name="FR-CAT-02 the cart needs an option, charges its price and respects its stock; checkout deducts and cancelling restocks it" file="tests/Feature/Catalog/ProductOptionsTest.php::FR-CAT-02 the cart needs an option, charges its price and respects its stock; checkout deducts and cancelling restocks it" class="Tests\Feature\Catalog\ProductOptionsTest" classname="Tests.Feature.Catalog.ProductOptionsTest" assertions="13" time="0.040930"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Catalog\ProductsTest" file="tests/Feature/Catalog/ProductsTest.php" tests="13" assertions="104" errors="0" failures="0" skipped="0" time="0.243145">
+        <testcase name="FR-CAT-01 an owner starts a draft from a short note and lands on the review step" file="tests/Feature/Catalog/ProductsTest.php::FR-CAT-01 an owner starts a draft from a short note and lands on the review step" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="7" time="0.016389"/>
+        <testcase name="FR-CAT-01 photos start a draft and are stored on the public disk" file="tests/Feature/Catalog/ProductsTest.php::FR-CAT-01 photos start a draft and are stored on the public disk" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="4" time="0.017368"/>
+        <testcase name="FR-CAT-01 saving and publishing from the review step" file="tests/Feature/Catalog/ProductsTest.php::FR-CAT-01 saving and publishing from the review step" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="7" time="0.019286"/>
+        <testcase name="FR-CAT-01 a product cannot go live without a price" file="tests/Feature/Catalog/ProductsTest.php::FR-CAT-01 a product cannot go live without a price" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="3" time="0.016801"/>
+        <testcase name="FR-CAT-01 bad amounts are rejected with a clear message" file="tests/Feature/Catalog/ProductsTest.php::FR-CAT-01 bad amounts are rejected with a clear message" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="2" time="0.021316"/>
+        <testcase name="FR-CAT-01 the list filters by status, stock and search, with counts" file="tests/Feature/Catalog/ProductsTest.php::FR-CAT-01 the list filters by status, stock and search, with counts" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="43" time="0.033728"/>
+        <testcase name="NFR-SEC-05 another store's product is a 404" file="tests/Feature/Catalog/ProductsTest.php::NFR-SEC-05 another store's product is a 404" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="3" time="0.020195"/>
+        <testcase name="FR-ACC-03 staff can view products but not change them" file="tests/Feature/Catalog/ProductsTest.php::FR-ACC-03 staff can view products but not change them" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="3" time="0.022832"/>
+        <testcase name="FR-CAT-01 CSV import creates drafts" file="tests/Feature/Catalog/ProductsTest.php::FR-CAT-01 CSV import creates drafts" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="3" time="0.016615"/>
+        <testcase name="FR-CAT-01 deleting a product removes it and its photos" file="tests/Feature/Catalog/ProductsTest.php::FR-CAT-01 deleting a product removes it and its photos" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="4" time="0.021178"/>
+        <testcase name="FR-ONB-10 adding a product completes the checklist step and the dashboard shows stock" file="tests/Feature/Catalog/ProductsTest.php::FR-ONB-10 adding a product completes the checklist step and the dashboard shows stock" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="21" time="0.021618"/>
+        <testcase name="the note parser reads Arabic notes and Eastern digits" file="tests/Feature/Catalog/ProductsTest.php::the note parser reads Arabic notes and Eastern digits" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="1" time="0.008030"/>
+        <testcase name="the note parser understands &quot;for 1,250 pounds&quot;" file="tests/Feature/Catalog/ProductsTest.php::the note parser understands &quot;for 1,250 pounds&quot;" class="Tests\Feature\Catalog\ProductsTest" classname="Tests.Feature.Catalog.ProductsTest" assertions="3" time="0.007789"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Catalog\StorefrontArabicSearchTest" file="tests/Feature/Catalog/StorefrontArabicSearchTest.php" tests="4" assertions="8" errors="0" failures="3" skipped="0" time="0.075166">
+        <testcase name="FR-CAT-05 storefront search matches the exact Arabic spelling" file="tests/Feature/Catalog/StorefrontArabicSearchTest.php::FR-CAT-05 storefront search matches the exact Arabic spelling" class="Tests\Feature\Catalog\StorefrontArabicSearchTest" classname="Tests.Feature.Catalog.StorefrontArabicSearchTest" assertions="2" time="0.023722"/>
+        <testcase name="FR-CAT-05 storefront search ignores hamza on alef" file="tests/Feature/Catalog/StorefrontArabicSearchTest.php::FR-CAT-05 storefront search ignores hamza on alef" class="Tests\Feature\Catalog\StorefrontArabicSearchTest" classname="Tests.Feature.Catalog.StorefrontArabicSearchTest" assertions="2" time="0.019014">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">FR-CAT-05 storefront search ignores hamza on alefFailed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="ar" dir="rtl" data-mode="light"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="utf-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;\n
+    &lt;title&gt;نتائج البحث · Lang, Wintheiser and Lowe&lt;/title&gt;\n
+                &lt;meta name="csrf-token" content="XEhmR5zUgFpED6soydBi2PVHKiZc8VTMtTgCvAyv"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;\n
+    &lt;link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&amp;amp;family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"&gt;\n
+        &lt;style&gt;\n
+        :root {\n
+            --primary: #111827;\n
+            --accent: #2563eb;\n
+            --bg: #ffffff;\n
+            --fg: #111111;\n
+            --radius: 8px;\n
+            --font-heading: 'Cairo', 'Noto Sans Arabic', system-ui, sans-serif;\n
+            --font-body: 'Cairo', 'Noto Sans Arabic', system-ui, sans-serif;\n
+            --page-width: 1280px;\n
+            --base-size: 16px;\n
+            --heading-weight: 600;\n
+            --heading-transform: none;\n
+            --heading-tracking: 0em;\n
+            --button-transform: none;\n
+        }\n
+    &lt;/style&gt;\n
+        &lt;/head&gt;\n
+&lt;body class="mv-body mv-template-search mv-buttons-solid" data-store="nile" data-locale="ar"\n
+      data-cart-url="/cart/items" data-cart-page="/ar/cart"&gt;\n
+            &lt;a href="#main" class="mv-skip"&gt;تخطَّ إلى المحتوى&lt;/a&gt;\n
+    &lt;div class="mv-header-group" data-mv-group="header"&gt;&lt;section id="mv-s-header" class="mv-section mv-section--header mv-w-full" style="--pt:16px;--pb:16px"&gt;&lt;div class="mv-container"  data-sticky  &gt;\n
+    &lt;div class="mv-header mv-header--logo-start"&gt;\n
+        &lt;button type="button" class="mv-tool mv-menu-toggle" data-drawer-open aria-expanded="false" aria-label="القائمة"&gt;\n
+            &lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;path d="M4 7h16M4 12h16M4 17h16"/&gt;&lt;/svg&gt;\n
+        &lt;/button&gt;\n
+        &lt;a class="mv-logo" href="/ar"&gt;\n
+            Lang, Wintheiser and Lowe                    &lt;/a&gt;\n
+        &lt;nav class="mv-nav " aria-label="القائمة الرئيسية"&gt;\n
+                                            &lt;div class="mv-nav__item"&gt;\n
+                    &lt;a class="mv-nav__link " href="/ar/shop"&gt;\n
+                        &lt;span&gt;المتجر&lt;/span&gt;\n
+                                            &lt;/a&gt;\n
+                                    &lt;/div&gt;\n
+                                            &lt;div class="mv-nav__item"&gt;\n
+                    &lt;a class="mv-nav__link " href="/ar/pages/about"&gt;\n
+                        &lt;span&gt;من نحن&lt;/span&gt;\n
+                                            &lt;/a&gt;\n
+                                    &lt;/div&gt;\n
+                    &lt;/nav&gt;\n
+        &lt;div class="mv-header__tools"&gt;\n
+                            &lt;a class="mv-tool" href="/en/search" hreflang="en" lang="en"&gt;EN&lt;/a&gt;\n
+                                        &lt;button type="button" class="mv-tool" data-search-toggle aria-expanded="false" aria-label="بحث"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="m20 20-3.5-3.5"/&gt;&lt;/svg&gt;&lt;/button&gt;\n
+                                        &lt;a class="mv-tool" href="/ar/cart" aria-label="السلة"&gt;\n
+                    &lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;path d="M6 7h12l-1 13H7L6 7Z"/&gt;&lt;path d="M9 7a3 3 0 0 1 6 0"/&gt;&lt;/svg&gt;\n
+                    &lt;span class="mv-tool__count" data-cart-count  hidden &gt;0&lt;/span&gt;\n
+                &lt;/a&gt;\n
+                    &lt;/div&gt;\n
+    &lt;/div&gt;\n
+            &lt;div class="mv-search-bar"&gt;\n
+            &lt;form action="/ar/search" method="get" role="search"&gt;\n
+                &lt;input class="mv-input" type="search" name="q" placeholder="ابحث عن منتج…" aria-label="بحث"&gt;\n
+                &lt;button class="mv-btn" type="submit"&gt;بحث&lt;/button&gt;\n
+            &lt;/form&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+&lt;div class="mv-drawer" role="dialog" aria-modal="true" aria-label="القائمة"&gt;\n
+    &lt;div class="mv-drawer__scrim" data-drawer-close&gt;&lt;/div&gt;\n
+    &lt;div class="mv-drawer__panel"&gt;\n
+        &lt;button type="button" class="mv-tool" data-drawer-close aria-label="إغلاق" style="align-self:flex-end"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;path d="M6 6l12 12M18 6 6 18"/&gt;&lt;/svg&gt;&lt;/button&gt;\n
+                    &lt;a href="/ar/shop"&gt;&lt;span&gt;المتجر&lt;/span&gt;&lt;span class="mv-num"&gt;01&lt;/span&gt;&lt;/a&gt;\n
+                                            &lt;a href="/ar/pages/about"&gt;&lt;span&gt;من نحن&lt;/span&gt;&lt;span class="mv-num"&gt;02&lt;/span&gt;&lt;/a&gt;\n
+                                        &lt;a href="/en/search"&gt;English&lt;/a&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+&lt;/section&gt;&lt;/div&gt;\n
+    &lt;main id="main" class="mv-main"&gt;\n
+            &lt;div class="mv-container"&gt;\n
+        &lt;div class="mv-page-head"&gt;\n
+            &lt;nav class="mv-breadcrumbs" aria-label="Breadcrumb"&gt;&lt;a href="/ar"&gt;الرئيسية&lt;/a&gt;&lt;span&gt;/&lt;/span&gt;&lt;span&gt;نتائج البحث&lt;/span&gt;&lt;/nav&gt;\n
+            &lt;h1 class="mv-h2" style="margin:0"&gt;نتائج البحث&lt;/h1&gt;\n
+                            &lt;form action="/ar/search" method="get" class="mv-inline-form" style="margin-top:16px" role="search"&gt;\n
+                    &lt;input class="mv-input" type="search" name="q" value="احذية" aria-label="بحث" placeholder="ابحث…"&gt;\n
+                    &lt;button class="mv-btn"&gt;بحث&lt;/button&gt;\n
+                &lt;/form&gt;\n
+                    &lt;/div&gt;\n
+        &lt;div class="mv-shop"&gt;\n
+            &lt;form class="mv-filters" method="get" action="/ar/search"&gt;\n
+                &lt;input type="hidden" name="q" value="احذية"&gt;                                &lt;fieldset&gt;\n
+                    &lt;legend&gt;السعر (ج.م)&lt;/legend&gt;\n
+                    &lt;div style="display:flex;gap:8px"&gt;\n
+                        &lt;input class="mv-input" type="number" min="0" name="min" value="" placeholder="من" aria-label="Min"&gt;\n
+                        &lt;input class="mv-input" type="number" min="0" name="max" value="" placeholder="إلى" aria-label="Max"&gt;\n
+                    &lt;/div&gt;\n
+                &lt;/fieldset&gt;\n
+                &lt;fieldset&gt;\n
+                    &lt;legend&gt;التوفر&lt;/legend&gt;\n
+                    &lt;label&gt;&lt;input type="checkbox" name="availability" value="in_stock" &gt; المتوفر فقط&lt;/label&gt;\n
+                &lt;/fieldset&gt;\n
+                &lt;input type="hidden" name="sort" value="newest"&gt;\n
+                &lt;button class="mv-btn mv-btn--outline"&gt;تطبيق&lt;/button&gt;\n
+            &lt;/form&gt;\n
+            &lt;div&gt;\n
+                &lt;div class="mv-toolbar"&gt;\n
+                    &lt;span&gt;0 منتج&lt;/span&gt;\n
+                    &lt;form method="get" action="/ar/search"&gt;\n
+                           &lt;input type="hidden" name="q" value="احذية"&gt;                         &lt;label class="mv-skip" for="sort"&gt;ترتيب&lt;/label&gt;\n
+                        &lt;select id="sort" class="mv-select" name="sort" onchange="this.form.submit()"&gt;\n
+                            &lt;option value="newest" selected&gt;الأحدث&lt;/option&gt;&lt;option value="best_selling" &gt;الأكثر مبيعاً&lt;/option&gt;&lt;option value="price_asc" &gt;السعر: الأقل&lt;/option&gt;&lt;option value="price_desc" &gt;السعر: الأعلى&lt;/option&gt;                        &lt;/select&gt;\n
+                    &lt;/form&gt;\n
+                &lt;/div&gt;\n
+                                    &lt;p class="mv-empty"&gt;لا توجد منتجات مطابقة.&lt;/p&gt;\n
+                            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+    &lt;/main&gt;\n
+    &lt;div class="mv-footer-group" data-mv-group="footer"&gt;&lt;section id="mv-s-footer" class="mv-section mv-section--footer mv-w-contained" style="--pt:64px;--pb:32px"&gt;&lt;div class="mv-container"&gt;\n
+    &lt;div class="mv-footer" style="--cols:3"&gt;\n
+        &lt;div&gt;\n
+            &lt;a class="mv-logo" href="/ar" style="margin-bottom:12px"&gt;Lang, Wintheiser and Lowe&lt;/a&gt;\n
+                    &lt;/div&gt;\n
+                                &lt;div&gt;\n
+                &lt;h2&gt;المتجر&lt;/h2&gt;                                        &lt;ul&gt;&lt;li&gt;&lt;a href="/ar/shop"&gt;كل المنتجات&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;\n
+                                    &lt;/div&gt;\n
+                                &lt;div&gt;\n
+                &lt;h2&gt;المساعدة&lt;/h2&gt;                                        &lt;ul&gt;&lt;li&gt;&lt;a href="/ar/pages/shipping"&gt;الشحن&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/ar/pages/returns"&gt;الاسترجاع&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/ar/track-order"&gt;تتبع الطلب&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;\n
+                                    &lt;/div&gt;\n
+                                &lt;div&gt;\n
+                &lt;h2&gt;النشرة البريدية&lt;/h2&gt;                                                                &lt;form class="mv-inline-form" action="/newsletter/subscribe" method="post" data-newsletter&gt;\n
+                            &lt;input class="mv-input" type="email" name="email" required aria-label="Email" placeholder="بريدك الإلكتروني"&gt;\n
+                            &lt;button class="mv-btn" type="submit" aria-label="اشترك"&gt;→&lt;/button&gt;\n
+                        &lt;/form&gt;\n
+                                    &lt;/div&gt;\n
+            &lt;/div&gt;\n
+    &lt;div class="mv-footer__bottom"&gt;\n
+        &lt;span&gt;© 2026 Lang, Wintheiser and Lowe · مدعوم من Minivora&lt;/span&gt;\n
+        &lt;div class="mv-pay" aria-label="طرق الدفع"&gt;&lt;span&gt;Visa&lt;/span&gt;&lt;span&gt;Mastercard&lt;/span&gt;&lt;span&gt;Meeza&lt;/span&gt;&lt;span&gt;InstaPay&lt;/span&gt;&lt;span&gt;Vodafone Cash&lt;/span&gt;&lt;span&gt;الدفع عند الاستلام&lt;/span&gt;&lt;/div&gt;        &lt;span style="display:flex;gap:16px"&gt;\n
+            &lt;a href="/en/search" style="color:inherit"&gt;English&lt;/a&gt;            &lt;a href="#main" style="color:inherit"&gt;للأعلى ↑&lt;/a&gt;        &lt;/span&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+&lt;/section&gt;&lt;/div&gt;\n
+    &lt;div class="mv-toast" role="status" aria-live="polite" hidden&gt;&lt;/div&gt;\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 9550) contains "أحذية جلد" [UTF-8](length: 17).
+at vendor/laravel/framework/src/Illuminate/Testing/TestResponseAssert.php:45
+at vendor/laravel/framework/src/Illuminate/Testing/TestResponse.php:710
+at tests/Feature/Catalog/StorefrontArabicSearchTest.php:20</failure>
+        </testcase>
+        <testcase name="FR-CAT-05 storefront search treats ta marbuta and ha as the same" file="tests/Feature/Catalog/StorefrontArabicSearchTest.php::FR-CAT-05 storefront search treats ta marbuta and ha as the same" class="Tests\Feature\Catalog\StorefrontArabicSearchTest" classname="Tests.Feature.Catalog.StorefrontArabicSearchTest" assertions="2" time="0.016152">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">FR-CAT-05 storefront search treats ta marbuta and ha as the sameFailed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="ar" dir="rtl" data-mode="light"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="utf-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;\n
+    &lt;title&gt;نتائج البحث · Kuhic-Barton&lt;/title&gt;\n
+                &lt;meta name="csrf-token" content="mpB6nondJgdhUCUaoIicJlMyujaDeRZXqVQwR2oo"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;\n
+    &lt;link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&amp;amp;family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"&gt;\n
+        &lt;style&gt;\n
+        :root {\n
+            --primary: #111827;\n
+            --accent: #2563eb;\n
+            --bg: #ffffff;\n
+            --fg: #111111;\n
+            --radius: 8px;\n
+            --font-heading: 'Cairo', 'Noto Sans Arabic', system-ui, sans-serif;\n
+            --font-body: 'Cairo', 'Noto Sans Arabic', system-ui, sans-serif;\n
+            --page-width: 1280px;\n
+            --base-size: 16px;\n
+            --heading-weight: 600;\n
+            --heading-transform: none;\n
+            --heading-tracking: 0em;\n
+            --button-transform: none;\n
+        }\n
+    &lt;/style&gt;\n
+        &lt;/head&gt;\n
+&lt;body class="mv-body mv-template-search mv-buttons-solid" data-store="nile" data-locale="ar"\n
+      data-cart-url="/cart/items" data-cart-page="/ar/cart"&gt;\n
+            &lt;a href="#main" class="mv-skip"&gt;تخطَّ إلى المحتوى&lt;/a&gt;\n
+    &lt;div class="mv-header-group" data-mv-group="header"&gt;&lt;section id="mv-s-header" class="mv-section mv-section--header mv-w-full" style="--pt:16px;--pb:16px"&gt;&lt;div class="mv-container"  data-sticky  &gt;\n
+    &lt;div class="mv-header mv-header--logo-start"&gt;\n
+        &lt;button type="button" class="mv-tool mv-menu-toggle" data-drawer-open aria-expanded="false" aria-label="القائمة"&gt;\n
+            &lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;path d="M4 7h16M4 12h16M4 17h16"/&gt;&lt;/svg&gt;\n
+        &lt;/button&gt;\n
+        &lt;a class="mv-logo" href="/ar"&gt;\n
+            Kuhic-Barton                    &lt;/a&gt;\n
+        &lt;nav class="mv-nav " aria-label="القائمة الرئيسية"&gt;\n
+                                            &lt;div class="mv-nav__item"&gt;\n
+                    &lt;a class="mv-nav__link " href="/ar/shop"&gt;\n
+                        &lt;span&gt;المتجر&lt;/span&gt;\n
+                                            &lt;/a&gt;\n
+                                    &lt;/div&gt;\n
+                                            &lt;div class="mv-nav__item"&gt;\n
+                    &lt;a class="mv-nav__link " href="/ar/pages/about"&gt;\n
+                        &lt;span&gt;من نحن&lt;/span&gt;\n
+                                            &lt;/a&gt;\n
+                                    &lt;/div&gt;\n
+                    &lt;/nav&gt;\n
+        &lt;div class="mv-header__tools"&gt;\n
+                            &lt;a class="mv-tool" href="/en/search" hreflang="en" lang="en"&gt;EN&lt;/a&gt;\n
+                                        &lt;button type="button" class="mv-tool" data-search-toggle aria-expanded="false" aria-label="بحث"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="m20 20-3.5-3.5"/&gt;&lt;/svg&gt;&lt;/button&gt;\n
+                                        &lt;a class="mv-tool" href="/ar/cart" aria-label="السلة"&gt;\n
+                    &lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;path d="M6 7h12l-1 13H7L6 7Z"/&gt;&lt;path d="M9 7a3 3 0 0 1 6 0"/&gt;&lt;/svg&gt;\n
+                    &lt;span class="mv-tool__count" data-cart-count  hidden &gt;0&lt;/span&gt;\n
+                &lt;/a&gt;\n
+                    &lt;/div&gt;\n
+    &lt;/div&gt;\n
+            &lt;div class="mv-search-bar"&gt;\n
+            &lt;form action="/ar/search" method="get" role="search"&gt;\n
+                &lt;input class="mv-input" type="search" name="q" placeholder="ابحث عن منتج…" aria-label="بحث"&gt;\n
+                &lt;button class="mv-btn" type="submit"&gt;بحث&lt;/button&gt;\n
+            &lt;/form&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+&lt;div class="mv-drawer" role="dialog" aria-modal="true" aria-label="القائمة"&gt;\n
+    &lt;div class="mv-drawer__scrim" data-drawer-close&gt;&lt;/div&gt;\n
+    &lt;div class="mv-drawer__panel"&gt;\n
+        &lt;button type="button" class="mv-tool" data-drawer-close aria-label="إغلاق" style="align-self:flex-end"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;path d="M6 6l12 12M18 6 6 18"/&gt;&lt;/svg&gt;&lt;/button&gt;\n
+                    &lt;a href="/ar/shop"&gt;&lt;span&gt;المتجر&lt;/span&gt;&lt;span class="mv-num"&gt;01&lt;/span&gt;&lt;/a&gt;\n
+                                            &lt;a href="/ar/pages/about"&gt;&lt;span&gt;من نحن&lt;/span&gt;&lt;span class="mv-num"&gt;02&lt;/span&gt;&lt;/a&gt;\n
+                                        &lt;a href="/en/search"&gt;English&lt;/a&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+&lt;/section&gt;&lt;/div&gt;\n
+    &lt;main id="main" class="mv-main"&gt;\n
+            &lt;div class="mv-container"&gt;\n
+        &lt;div class="mv-page-head"&gt;\n
+            &lt;nav class="mv-breadcrumbs" aria-label="Breadcrumb"&gt;&lt;a href="/ar"&gt;الرئيسية&lt;/a&gt;&lt;span&gt;/&lt;/span&gt;&lt;span&gt;نتائج البحث&lt;/span&gt;&lt;/nav&gt;\n
+            &lt;h1 class="mv-h2" style="margin:0"&gt;نتائج البحث&lt;/h1&gt;\n
+                            &lt;form action="/ar/search" method="get" class="mv-inline-form" style="margin-top:16px" role="search"&gt;\n
+                    &lt;input class="mv-input" type="search" name="q" value="احذيه" aria-label="بحث" placeholder="ابحث…"&gt;\n
+                    &lt;button class="mv-btn"&gt;بحث&lt;/button&gt;\n
+                &lt;/form&gt;\n
+                    &lt;/div&gt;\n
+        &lt;div class="mv-shop"&gt;\n
+            &lt;form class="mv-filters" method="get" action="/ar/search"&gt;\n
+                &lt;input type="hidden" name="q" value="احذيه"&gt;                                &lt;fieldset&gt;\n
+                    &lt;legend&gt;السعر (ج.م)&lt;/legend&gt;\n
+                    &lt;div style="display:flex;gap:8px"&gt;\n
+                        &lt;input class="mv-input" type="number" min="0" name="min" value="" placeholder="من" aria-label="Min"&gt;\n
+                        &lt;input class="mv-input" type="number" min="0" name="max" value="" placeholder="إلى" aria-label="Max"&gt;\n
+                    &lt;/div&gt;\n
+                &lt;/fieldset&gt;\n
+                &lt;fieldset&gt;\n
+                    &lt;legend&gt;التوفر&lt;/legend&gt;\n
+                    &lt;label&gt;&lt;input type="checkbox" name="availability" value="in_stock" &gt; المتوفر فقط&lt;/label&gt;\n
+                &lt;/fieldset&gt;\n
+                &lt;input type="hidden" name="sort" value="newest"&gt;\n
+                &lt;button class="mv-btn mv-btn--outline"&gt;تطبيق&lt;/button&gt;\n
+            &lt;/form&gt;\n
+            &lt;div&gt;\n
+                &lt;div class="mv-toolbar"&gt;\n
+                    &lt;span&gt;0 منتج&lt;/span&gt;\n
+                    &lt;form method="get" action="/ar/search"&gt;\n
+                           &lt;input type="hidden" name="q" value="احذيه"&gt;                         &lt;label class="mv-skip" for="sort"&gt;ترتيب&lt;/label&gt;\n
+                        &lt;select id="sort" class="mv-select" name="sort" onchange="this.form.submit()"&gt;\n
+                            &lt;option value="newest" selected&gt;الأحدث&lt;/option&gt;&lt;option value="best_selling" &gt;الأكثر مبيعاً&lt;/option&gt;&lt;option value="price_asc" &gt;السعر: الأقل&lt;/option&gt;&lt;option value="price_desc" &gt;السعر: الأعلى&lt;/option&gt;                        &lt;/select&gt;\n
+                    &lt;/form&gt;\n
+                &lt;/div&gt;\n
+                                    &lt;p class="mv-empty"&gt;لا توجد منتجات مطابقة.&lt;/p&gt;\n
+                            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+    &lt;/main&gt;\n
+    &lt;div class="mv-footer-group" data-mv-group="footer"&gt;&lt;section id="mv-s-footer" class="mv-section mv-section--footer mv-w-contained" style="--pt:64px;--pb:32px"&gt;&lt;div class="mv-container"&gt;\n
+    &lt;div class="mv-footer" style="--cols:3"&gt;\n
+        &lt;div&gt;\n
+            &lt;a class="mv-logo" href="/ar" style="margin-bottom:12px"&gt;Kuhic-Barton&lt;/a&gt;\n
+                    &lt;/div&gt;\n
+                                &lt;div&gt;\n
+                &lt;h2&gt;المتجر&lt;/h2&gt;                                        &lt;ul&gt;&lt;li&gt;&lt;a href="/ar/shop"&gt;كل المنتجات&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;\n
+                                    &lt;/div&gt;\n
+                                &lt;div&gt;\n
+                &lt;h2&gt;المساعدة&lt;/h2&gt;                                        &lt;ul&gt;&lt;li&gt;&lt;a href="/ar/pages/shipping"&gt;الشحن&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/ar/pages/returns"&gt;الاسترجاع&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/ar/track-order"&gt;تتبع الطلب&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;\n
+                                    &lt;/div&gt;\n
+                                &lt;div&gt;\n
+                &lt;h2&gt;النشرة البريدية&lt;/h2&gt;                                                                &lt;form class="mv-inline-form" action="/newsletter/subscribe" method="post" data-newsletter&gt;\n
+                            &lt;input class="mv-input" type="email" name="email" required aria-label="Email" placeholder="بريدك الإلكتروني"&gt;\n
+                            &lt;button class="mv-btn" type="submit" aria-label="اشترك"&gt;→&lt;/button&gt;\n
+                        &lt;/form&gt;\n
+                                    &lt;/div&gt;\n
+            &lt;/div&gt;\n
+    &lt;div class="mv-footer__bottom"&gt;\n
+        &lt;span&gt;© 2026 Kuhic-Barton · مدعوم من Minivora&lt;/span&gt;\n
+        &lt;div class="mv-pay" aria-label="طرق الدفع"&gt;&lt;span&gt;Visa&lt;/span&gt;&lt;span&gt;Mastercard&lt;/span&gt;&lt;span&gt;Meeza&lt;/span&gt;&lt;span&gt;InstaPay&lt;/span&gt;&lt;span&gt;Vodafone Cash&lt;/span&gt;&lt;span&gt;الدفع عند الاستلام&lt;/span&gt;&lt;/div&gt;        &lt;span style="display:flex;gap:16px"&gt;\n
+            &lt;a href="/en/search" style="color:inherit"&gt;English&lt;/a&gt;            &lt;a href="#main" style="color:inherit"&gt;للأعلى ↑&lt;/a&gt;        &lt;/span&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+&lt;/section&gt;&lt;/div&gt;\n
+    &lt;div class="mv-toast" role="status" aria-live="polite" hidden&gt;&lt;/div&gt;\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 9498) contains "أحذية جلد" [UTF-8](length: 17).
+at vendor/laravel/framework/src/Illuminate/Testing/TestResponseAssert.php:45
+at vendor/laravel/framework/src/Illuminate/Testing/TestResponse.php:710
+at tests/Feature/Catalog/StorefrontArabicSearchTest.php:24</failure>
+        </testcase>
+        <testcase name="FR-CAT-05 storefront search ignores tashkeel" file="tests/Feature/Catalog/StorefrontArabicSearchTest.php::FR-CAT-05 storefront search ignores tashkeel" class="Tests\Feature\Catalog\StorefrontArabicSearchTest" classname="Tests.Feature.Catalog.StorefrontArabicSearchTest" assertions="2" time="0.016279">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">FR-CAT-05 storefront search ignores tashkeelFailed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="ar" dir="rtl" data-mode="light"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="utf-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;\n
+    &lt;title&gt;نتائج البحث · Auer, Walker and Mayer&lt;/title&gt;\n
+                &lt;meta name="csrf-token" content="shonQokDAOEUDUll660EjTVtW19zPjlZcQyvR5aG"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;\n
+    &lt;link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&amp;amp;family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"&gt;\n
+        &lt;style&gt;\n
+        :root {\n
+            --primary: #111827;\n
+            --accent: #2563eb;\n
+            --bg: #ffffff;\n
+            --fg: #111111;\n
+            --radius: 8px;\n
+            --font-heading: 'Cairo', 'Noto Sans Arabic', system-ui, sans-serif;\n
+            --font-body: 'Cairo', 'Noto Sans Arabic', system-ui, sans-serif;\n
+            --page-width: 1280px;\n
+            --base-size: 16px;\n
+            --heading-weight: 600;\n
+            --heading-transform: none;\n
+            --heading-tracking: 0em;\n
+            --button-transform: none;\n
+        }\n
+    &lt;/style&gt;\n
+        &lt;/head&gt;\n
+&lt;body class="mv-body mv-template-search mv-buttons-solid" data-store="nile" data-locale="ar"\n
+      data-cart-url="/cart/items" data-cart-page="/ar/cart"&gt;\n
+            &lt;a href="#main" class="mv-skip"&gt;تخطَّ إلى المحتوى&lt;/a&gt;\n
+    &lt;div class="mv-header-group" data-mv-group="header"&gt;&lt;section id="mv-s-header" class="mv-section mv-section--header mv-w-full" style="--pt:16px;--pb:16px"&gt;&lt;div class="mv-container"  data-sticky  &gt;\n
+    &lt;div class="mv-header mv-header--logo-start"&gt;\n
+        &lt;button type="button" class="mv-tool mv-menu-toggle" data-drawer-open aria-expanded="false" aria-label="القائمة"&gt;\n
+            &lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;path d="M4 7h16M4 12h16M4 17h16"/&gt;&lt;/svg&gt;\n
+        &lt;/button&gt;\n
+        &lt;a class="mv-logo" href="/ar"&gt;\n
+            Auer, Walker and Mayer                    &lt;/a&gt;\n
+        &lt;nav class="mv-nav " aria-label="القائمة الرئيسية"&gt;\n
+                                            &lt;div class="mv-nav__item"&gt;\n
+                    &lt;a class="mv-nav__link " href="/ar/shop"&gt;\n
+                        &lt;span&gt;المتجر&lt;/span&gt;\n
+                                            &lt;/a&gt;\n
+                                    &lt;/div&gt;\n
+                                            &lt;div class="mv-nav__item"&gt;\n
+                    &lt;a class="mv-nav__link " href="/ar/pages/about"&gt;\n
+                        &lt;span&gt;من نحن&lt;/span&gt;\n
+                                            &lt;/a&gt;\n
+                                    &lt;/div&gt;\n
+                    &lt;/nav&gt;\n
+        &lt;div class="mv-header__tools"&gt;\n
+                            &lt;a class="mv-tool" href="/en/search" hreflang="en" lang="en"&gt;EN&lt;/a&gt;\n
+                                        &lt;button type="button" class="mv-tool" data-search-toggle aria-expanded="false" aria-label="بحث"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;circle cx="11" cy="11" r="7"/&gt;&lt;path d="m20 20-3.5-3.5"/&gt;&lt;/svg&gt;&lt;/button&gt;\n
+                                        &lt;a class="mv-tool" href="/ar/cart" aria-label="السلة"&gt;\n
+                    &lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;path d="M6 7h12l-1 13H7L6 7Z"/&gt;&lt;path d="M9 7a3 3 0 0 1 6 0"/&gt;&lt;/svg&gt;\n
+                    &lt;span class="mv-tool__count" data-cart-count  hidden &gt;0&lt;/span&gt;\n
+                &lt;/a&gt;\n
+                    &lt;/div&gt;\n
+    &lt;/div&gt;\n
+            &lt;div class="mv-search-bar"&gt;\n
+            &lt;form action="/ar/search" method="get" role="search"&gt;\n
+                &lt;input class="mv-input" type="search" name="q" placeholder="ابحث عن منتج…" aria-label="بحث"&gt;\n
+                &lt;button class="mv-btn" type="submit"&gt;بحث&lt;/button&gt;\n
+            &lt;/form&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+&lt;div class="mv-drawer" role="dialog" aria-modal="true" aria-label="القائمة"&gt;\n
+    &lt;div class="mv-drawer__scrim" data-drawer-close&gt;&lt;/div&gt;\n
+    &lt;div class="mv-drawer__panel"&gt;\n
+        &lt;button type="button" class="mv-tool" data-drawer-close aria-label="إغلاق" style="align-self:flex-end"&gt;&lt;svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"&gt;&lt;path d="M6 6l12 12M18 6 6 18"/&gt;&lt;/svg&gt;&lt;/button&gt;\n
+                    &lt;a href="/ar/shop"&gt;&lt;span&gt;المتجر&lt;/span&gt;&lt;span class="mv-num"&gt;01&lt;/span&gt;&lt;/a&gt;\n
+                                            &lt;a href="/ar/pages/about"&gt;&lt;span&gt;من نحن&lt;/span&gt;&lt;span class="mv-num"&gt;02&lt;/span&gt;&lt;/a&gt;\n
+                                        &lt;a href="/en/search"&gt;English&lt;/a&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+&lt;/section&gt;&lt;/div&gt;\n
+    &lt;main id="main" class="mv-main"&gt;\n
+            &lt;div class="mv-container"&gt;\n
+        &lt;div class="mv-page-head"&gt;\n
+            &lt;nav class="mv-breadcrumbs" aria-label="Breadcrumb"&gt;&lt;a href="/ar"&gt;الرئيسية&lt;/a&gt;&lt;span&gt;/&lt;/span&gt;&lt;span&gt;نتائج البحث&lt;/span&gt;&lt;/nav&gt;\n
+            &lt;h1 class="mv-h2" style="margin:0"&gt;نتائج البحث&lt;/h1&gt;\n
+                            &lt;form action="/ar/search" method="get" class="mv-inline-form" style="margin-top:16px" role="search"&gt;\n
+                    &lt;input class="mv-input" type="search" name="q" value="فخار" aria-label="بحث" placeholder="ابحث…"&gt;\n
+                    &lt;button class="mv-btn"&gt;بحث&lt;/button&gt;\n
+                &lt;/form&gt;\n
+                    &lt;/div&gt;\n
+        &lt;div class="mv-shop"&gt;\n
+            &lt;form class="mv-filters" method="get" action="/ar/search"&gt;\n
+                &lt;input type="hidden" name="q" value="فخار"&gt;                                &lt;fieldset&gt;\n
+                    &lt;legend&gt;السعر (ج.م)&lt;/legend&gt;\n
+                    &lt;div style="display:flex;gap:8px"&gt;\n
+                        &lt;input class="mv-input" type="number" min="0" name="min" value="" placeholder="من" aria-label="Min"&gt;\n
+                        &lt;input class="mv-input" type="number" min="0" name="max" value="" placeholder="إلى" aria-label="Max"&gt;\n
+                    &lt;/div&gt;\n
+                &lt;/fieldset&gt;\n
+                &lt;fieldset&gt;\n
+                    &lt;legend&gt;التوفر&lt;/legend&gt;\n
+                    &lt;label&gt;&lt;input type="checkbox" name="availability" value="in_stock" &gt; المتوفر فقط&lt;/label&gt;\n
+                &lt;/fieldset&gt;\n
+                &lt;input type="hidden" name="sort" value="newest"&gt;\n
+                &lt;button class="mv-btn mv-btn--outline"&gt;تطبيق&lt;/button&gt;\n
+            &lt;/form&gt;\n
+            &lt;div&gt;\n
+                &lt;div class="mv-toolbar"&gt;\n
+                    &lt;span&gt;0 منتج&lt;/span&gt;\n
+                    &lt;form method="get" action="/ar/search"&gt;\n
+                           &lt;input type="hidden" name="q" value="فخار"&gt;                         &lt;label class="mv-skip" for="sort"&gt;ترتيب&lt;/label&gt;\n
+                        &lt;select id="sort" class="mv-select" name="sort" onchange="this.form.submit()"&gt;\n
+                            &lt;option value="newest" selected&gt;الأحدث&lt;/option&gt;&lt;option value="best_selling" &gt;الأكثر مبيعاً&lt;/option&gt;&lt;option value="price_asc" &gt;السعر: الأقل&lt;/option&gt;&lt;option value="price_desc" &gt;السعر: الأعلى&lt;/option&gt;                        &lt;/select&gt;\n
+                    &lt;/form&gt;\n
+                &lt;/div&gt;\n
+                                    &lt;p class="mv-empty"&gt;لا توجد منتجات مطابقة.&lt;/p&gt;\n
+                            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+    &lt;/main&gt;\n
+    &lt;div class="mv-footer-group" data-mv-group="footer"&gt;&lt;section id="mv-s-footer" class="mv-section mv-section--footer mv-w-contained" style="--pt:64px;--pb:32px"&gt;&lt;div class="mv-container"&gt;\n
+    &lt;div class="mv-footer" style="--cols:3"&gt;\n
+        &lt;div&gt;\n
+            &lt;a class="mv-logo" href="/ar" style="margin-bottom:12px"&gt;Auer, Walker and Mayer&lt;/a&gt;\n
+                    &lt;/div&gt;\n
+                                &lt;div&gt;\n
+                &lt;h2&gt;المتجر&lt;/h2&gt;                                        &lt;ul&gt;&lt;li&gt;&lt;a href="/ar/shop"&gt;كل المنتجات&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;\n
+                                    &lt;/div&gt;\n
+                                &lt;div&gt;\n
+                &lt;h2&gt;المساعدة&lt;/h2&gt;                                        &lt;ul&gt;&lt;li&gt;&lt;a href="/ar/pages/shipping"&gt;الشحن&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/ar/pages/returns"&gt;الاسترجاع&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="/ar/track-order"&gt;تتبع الطلب&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;\n
+                                    &lt;/div&gt;\n
+                                &lt;div&gt;\n
+                &lt;h2&gt;النشرة البريدية&lt;/h2&gt;                                                                &lt;form class="mv-inline-form" action="/newsletter/subscribe" method="post" data-newsletter&gt;\n
+                            &lt;input class="mv-input" type="email" name="email" required aria-label="Email" placeholder="بريدك الإلكتروني"&gt;\n
+                            &lt;button class="mv-btn" type="submit" aria-label="اشترك"&gt;→&lt;/button&gt;\n
+                        &lt;/form&gt;\n
+                                    &lt;/div&gt;\n
+            &lt;/div&gt;\n
+    &lt;div class="mv-footer__bottom"&gt;\n
+        &lt;span&gt;© 2026 Auer, Walker and Mayer · مدعوم من Minivora&lt;/span&gt;\n
+        &lt;div class="mv-pay" aria-label="طرق الدفع"&gt;&lt;span&gt;Visa&lt;/span&gt;&lt;span&gt;Mastercard&lt;/span&gt;&lt;span&gt;Meeza&lt;/span&gt;&lt;span&gt;InstaPay&lt;/span&gt;&lt;span&gt;Vodafone Cash&lt;/span&gt;&lt;span&gt;الدفع عند الاستلام&lt;/span&gt;&lt;/div&gt;        &lt;span style="display:flex;gap:16px"&gt;\n
+            &lt;a href="/en/search" style="color:inherit"&gt;English&lt;/a&gt;            &lt;a href="#main" style="color:inherit"&gt;للأعلى ↑&lt;/a&gt;        &lt;/span&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+&lt;/section&gt;&lt;/div&gt;\n
+    &lt;div class="mv-toast" role="status" aria-live="polite" hidden&gt;&lt;/div&gt;\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 9532) contains "فخّار صعيدي" [UTF-8](length: 21).
+at vendor/laravel/framework/src/Illuminate/Testing/TestResponseAssert.php:45
+at vendor/laravel/framework/src/Illuminate/Testing/TestResponse.php:710
+at tests/Feature/Catalog/StorefrontArabicSearchTest.php:28</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\Checkout\CheckoutPageTest" file="tests/Feature/Checkout/CheckoutPageTest.php" tests="2" assertions="16" errors="0" failures="0" skipped="0" time="0.030931">
+        <testsuite name="NFR-USE-03 FR-PAY-01 storefront checkout renders at most 8 visible shopper fields in AR and EN" tests="2" assertions="16" errors="0" failures="0" skipped="0" time="0.030931">
+          <testcase name="NFR-USE-03 FR-PAY-01 storefront checkout renders at most 8 visible shopper fields in AR and EN with data set &quot;dataset &quot;Arabic RTL&quot;&quot;" file="tests/Feature/Checkout/CheckoutPageTest.php::NFR-USE-03 FR-PAY-01 storefront checkout renders at most 8 visible shopper fields in AR and EN with data set &quot;dataset &quot;Arabic RTL&quot;&quot;" class="Tests\Feature\Checkout\CheckoutPageTest" classname="Tests.Feature.Checkout.CheckoutPageTest" assertions="8" time="0.016046"/>
+          <testcase name="NFR-USE-03 FR-PAY-01 storefront checkout renders at most 8 visible shopper fields in AR and EN with data set &quot;dataset &quot;English LTR&quot;&quot;" file="tests/Feature/Checkout/CheckoutPageTest.php::NFR-USE-03 FR-PAY-01 storefront checkout renders at most 8 visible shopper fields in AR and EN with data set &quot;dataset &quot;English LTR&quot;&quot;" class="Tests\Feature\Checkout\CheckoutPageTest" classname="Tests.Feature.Checkout.CheckoutPageTest" assertions="8" time="0.014885"/>
+        </testsuite>
+      </testsuite>
+      <testsuite name="Tests\Feature\Checkout\CheckoutPricingIntegrityTest" file="tests/Feature/Checkout/CheckoutPricingIntegrityTest.php" tests="3" assertions="14" errors="0" failures="3" skipped="0" time="0.114327">
+        <testcase name="FR-PAY-01 a shopper cannot waive shipping by posting free_shipping_threshold" file="tests/Feature/Checkout/CheckoutPricingIntegrityTest.php::FR-PAY-01 a shopper cannot waive shipping by posting free_shipping_threshold" class="Tests\Feature\Checkout\CheckoutPricingIntegrityTest" classname="Tests.Feature.Checkout.CheckoutPricingIntegrityTest" assertions="6" time="0.047454">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">FR-PAY-01 a shopper cannot waive shipping by posting free_shipping_thresholdFailed asserting that 0 is identical to 10500.
+at tests/Feature/Checkout/CheckoutPricingIntegrityTest.php:43</failure>
+        </testcase>
+        <testcase name="FR-PAY-05 the COD fee comes from the store, not from the shopper request" file="tests/Feature/Checkout/CheckoutPricingIntegrityTest.php::FR-PAY-05 the COD fee comes from the store, not from the shopper request" class="Tests\Feature\Checkout\CheckoutPricingIntegrityTest" classname="Tests.Feature.Checkout.CheckoutPricingIntegrityTest" assertions="5" time="0.040670">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">FR-PAY-05 the COD fee comes from the store, not from the shopper requestFailed asserting that 535500 is identical to 35500.
+at tests/Feature/Checkout/CheckoutPricingIntegrityTest.php:52</failure>
+        </testcase>
+        <testcase name="FR-PAY-01 an unknown governorate is not shipped for free" file="tests/Feature/Checkout/CheckoutPricingIntegrityTest.php::FR-PAY-01 an unknown governorate is not shipped for free" class="Tests\Feature\Checkout\CheckoutPricingIntegrityTest" classname="Tests.Feature.Checkout.CheckoutPricingIntegrityTest" assertions="3" time="0.026203">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">FR-PAY-01 an unknown governorate is not shipped for freeFailed asserting that 0 is greater than 0.
+at tests/Feature/Checkout/CheckoutPricingIntegrityTest.php:65</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\Checkout\CheckoutTest" file="tests/Feature/Checkout/CheckoutTest.php" tests="11" assertions="118" errors="0" failures="0" skipped="0" time="0.333835">
+        <testcase name="FR-PAY-02 normalizes valid Egyptian mobile numbers and rejects invalid ones" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-02 normalizes valid Egyptian mobile numbers and rejects invalid ones" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="10" time="0.008363"/>
+        <testcase name="FR-PAY-01 guest single-page checkout places an order without an account and deducts stock" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-01 guest single-page checkout places an order without an account and deducts stock" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="12" time="0.020872"/>
+        <testcase name="FR-PAY-03 shipping fee comes from store governorate zone and honors free-shipping threshold" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-03 shipping fee comes from store governorate zone and honors free-shipping threshold" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="4" time="0.026108"/>
+        <testcase name="FR-PAY-05 COD supports optional cod_fee and posts balanced journal entry when delivered" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-05 COD supports optional cod_fee and posts balanced journal entry when delivered" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="10" time="0.038073"/>
+        <testcase name="FR-PAY-06 InstaPay stores receipt, keeps order pending until staff verifies, and is idempotent" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-06 InstaPay stores receipt, keeps order pending until staff verifies, and is idempotent" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="12" time="0.034771"/>
+        <testcase name="FR-PAY-08 Fawry generates deterministic 10-digit reference code in test mode and settles via webhook" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-08 Fawry generates deterministic 10-digit reference code in test mode and settles via webhook" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="7" time="0.044430"/>
+        <testcase name="FR-PAY-10 lead capture normalizes phone, upserts open lead, and marks converted on order placement" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-10 lead capture normalizes phone, upserts open lead, and marks converted on order placement" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="6" time="0.021495"/>
+        <testcase name="FR-PAY-11 FR-CRT-05 discount codes support percentage half-up rounding, fixed, free shipping, and enforce limits" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-11 FR-CRT-05 discount codes support percentage half-up rounding, fixed, free shipping, and enforce limits" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="14" time="0.024392"/>
+        <testcase name="FR-PAY-12 risk service flags prior refused COD, &gt;3 orders in 24h by phone or IP, and &gt;5x 30-day AOV" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-12 risk service flags prior refused COD, &gt;3 orders in 24h by phone or IP, and &gt;5x 30-day AOV" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="11" time="0.024721"/>
+        <testcase name="V-04 FR-PAY-04 FR-PAY-07 FR-PAY-09 NFR-SEC-14 NFR-OPS-03 Kashier and Paymob test mode, invalid HMAC 403, stale timestamp 403, and idempotent replayed/delayed webhooks" file="tests/Feature/Checkout/CheckoutTest.php::V-04 FR-PAY-04 FR-PAY-07 FR-PAY-09 NFR-SEC-14 NFR-OPS-03 Kashier and Paymob test mode, invalid HMAC 403, stale timestamp 403, and idempotent replayed/delayed webhooks" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="25" time="0.050688"/>
+        <testcase name="FR-PAY-01 FR-PAY-09 CheckoutController and WebhookController handle requests end-to-end" file="tests/Feature/Checkout/CheckoutTest.php::FR-PAY-01 FR-PAY-09 CheckoutController and WebhookController handle requests end-to-end" class="Tests\Feature\Checkout\CheckoutTest" classname="Tests.Feature.Checkout.CheckoutTest" assertions="7" time="0.039923"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Checkout\StorefrontCheckoutFlowTest" file="tests/Feature/Checkout/StorefrontCheckoutFlowTest.php" tests="3" assertions="16" errors="0" failures="0" skipped="0" time="0.072728">
+        <testcase name="FR-PAY-01 FR-NTF-01 the checkout form places the order and shows the confirmation page" file="tests/Feature/Checkout/StorefrontCheckoutFlowTest.php::FR-PAY-01 FR-NTF-01 the checkout form places the order and shows the confirmation page" class="Tests\Feature\Checkout\StorefrontCheckoutFlowTest" classname="Tests.Feature.Checkout.StorefrontCheckoutFlowTest" assertions="10" time="0.036647"/>
+        <testcase name="FR-PAY-01 checkout form errors go back to the form instead of returning JSON" file="tests/Feature/Checkout/StorefrontCheckoutFlowTest.php::FR-PAY-01 checkout form errors go back to the form instead of returning JSON" class="Tests\Feature\Checkout\StorefrontCheckoutFlowTest" classname="Tests.Feature.Checkout.StorefrontCheckoutFlowTest" assertions="3" time="0.013006"/>
+        <testcase name="FR-ORD-05 the track-order page renders in the store layout" file="tests/Feature/Checkout/StorefrontCheckoutFlowTest.php::FR-ORD-05 the track-order page renders in the store layout" class="Tests\Feature\Checkout\StorefrontCheckoutFlowTest" classname="Tests.Feature.Checkout.StorefrontCheckoutFlowTest" assertions="3" time="0.023075"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Fpa\FpaWave4Test" file="tests/Feature/Fpa/FpaWave4Test.php" tests="3" assertions="83" errors="0" failures="0" skipped="0" time="0.044938">
+        <testcase name="FR-FPA-01 FR-FPA-02 monthly variance compares per-account budgets against actual ledger balances in integer piasters" file="tests/Feature/Fpa/FpaWave4Test.php::FR-FPA-01 FR-FPA-02 monthly variance compares per-account budgets against actual ledger balances in integer piasters" class="Tests\Feature\Fpa\FpaWave4Test" classname="Tests.Feature.Fpa.FpaWave4Test" assertions="40" time="0.024878"/>
+        <testcase name="FR-FPA-03 what-if scenario simulates price, discount, volume, ad spend, and shipping with exact piaster profit delta and saves scenario" file="tests/Feature/Fpa/FpaWave4Test.php::FR-FPA-03 what-if scenario simulates price, discount, volume, ad spend, and shipping with exact piaster profit delta and saves scenario" class="Tests\Feature\Fpa\FpaWave4Test" classname="Tests.Feature.Fpa.FpaWave4Test" assertions="27" time="0.012577"/>
+        <testcase name="FR-FPA-05 FR-FPA-06 commentary accepts grounded draft and rejects hallucinated figures with deterministic fallback" file="tests/Feature/Fpa/FpaWave4Test.php::FR-FPA-05 FR-FPA-06 commentary accepts grounded draft and rejects hallucinated figures with deterministic fallback" class="Tests\Feature\Fpa\FpaWave4Test" classname="Tests.Feature.Fpa.FpaWave4Test" assertions="16" time="0.007483"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Importers\AdornaImportTest" file="tests/Feature/Importers/AdornaImportTest.php" tests="3" assertions="66" errors="0" failures="0" skipped="0" time="0.079241">
+        <testcase name="FR-ONB-09 AdornaImporter converts EGP to integer piasters half-up and imports 100% idempotently" file="tests/Feature/Importers/AdornaImportTest.php::FR-ONB-09 AdornaImporter converts EGP to integer piasters half-up and imports 100% idempotently" class="Tests\Feature\Importers\AdornaImportTest" classname="Tests.Feature.Importers.AdornaImportTest" assertions="55" time="0.032035"/>
+        <testcase name="V-07 AdornaImporter::reconcile verifies piaster-exact parity across order counts, total stock, and 2-month sales" file="tests/Feature/Importers/AdornaImportTest.php::V-07 AdornaImporter::reconcile verifies piaster-exact parity across order counts, total stock, and 2-month sales" class="Tests\Feature\Importers\AdornaImportTest" classname="Tests.Feature.Importers.AdornaImportTest" assertions="6" time="0.023642"/>
+        <testcase name="NFR-REL-08 RunNightlyAdornaImport attaches WithoutOverlapping middleware keyed by store_id and imports data" file="tests/Feature/Importers/AdornaImportTest.php::NFR-REL-08 RunNightlyAdornaImport attaches WithoutOverlapping middleware keyed by store_id and imports data" class="Tests\Feature\Importers\AdornaImportTest" classname="Tests.Feature.Importers.AdornaImportTest" assertions="5" time="0.023564"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Ledger\FinanceFlowTest" file="tests/Feature/Ledger/FinanceFlowTest.php" tests="10" assertions="252" errors="0" failures="0" skipped="0" time="0.470813">
+        <testcase name="FR-LED-02 a card order posts sale and fee when paid, cost of goods when shipped" file="tests/Feature/Ledger/FinanceFlowTest.php::FR-LED-02 a card order posts sale and fee when paid, cost of goods when shipped" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="16" time="0.046664"/>
+        <testcase name="FR-LED-02 cash on delivery is revenue when delivered; a return refunds and restocks" file="tests/Feature/Ledger/FinanceFlowTest.php::FR-LED-02 cash on delivery is revenue when delivered; a return refunds and restocks" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="14" time="0.054450"/>
+        <testcase name="a COD order cancelled before payment posts nothing" file="tests/Feature/Ledger/FinanceFlowTest.php::a COD order cancelled before payment posts nothing" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="3" time="0.022244"/>
+        <testcase name="FR-LED-05 expenses post now or as bills, bills get paid, voiding reverses everything" file="tests/Feature/Ledger/FinanceFlowTest.php::FR-LED-05 expenses post now or as bills, bills get paid, voiding reverses everything" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="14" time="0.041141"/>
+        <testcase name="FR-LED-06 manual entries must balance; transfers move a gateway payout to the bank less charges" file="tests/Feature/Ledger/FinanceFlowTest.php::FR-LED-06 manual entries must balance; transfers move a gateway payout to the bank less charges" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="11" time="0.032640"/>
+        <testcase name="FR-LED-07 last month can be closed after confirming the bank; then it is locked; this month cannot be closed" file="tests/Feature/Ledger/FinanceFlowTest.php::FR-LED-07 last month can be closed after confirming the bank; then it is locked; this month cannot be closed" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="20" time="0.042393"/>
+        <testcase name="FR-FPA-01 budgets save and compare with actuals" file="tests/Feature/Ledger/FinanceFlowTest.php::FR-FPA-01 budgets save and compare with actuals" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="15" time="0.038066"/>
+        <testcase name="UC-11 the finance pages render with figures from the ledger" file="tests/Feature/Ledger/FinanceFlowTest.php::UC-11 the finance pages render with figures from the ledger" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="149" time="0.130885"/>
+        <testcase name="finance settings change VAT treatment of new sales" file="tests/Feature/Ledger/FinanceFlowTest.php::finance settings change VAT treatment of new sales" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="5" time="0.030772"/>
+        <testcase name="NFR-SEC staff cannot see finance; managers can read but not post" file="tests/Feature/Ledger/FinanceFlowTest.php::NFR-SEC staff cannot see finance; managers can read but not post" class="Tests\Feature\Ledger\FinanceFlowTest" classname="Tests.Feature.Ledger.FinanceFlowTest" assertions="5" time="0.031558"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Ledger\LedgerVerificationTest" file="tests/Feature/Ledger/LedgerVerificationTest.php" tests="2" assertions="41" errors="0" failures="0" skipped="0" time="0.053893">
+        <testcase name="FR-LED-03 NFR-SEC-12 posted journal entries and lines refuse edits and deletes" file="tests/Feature/Ledger/LedgerVerificationTest.php::FR-LED-03 NFR-SEC-12 posted journal entries and lines refuse edits and deletes" class="Tests\Feature\Ledger\LedgerVerificationTest" classname="Tests.Feature.Ledger.LedgerVerificationTest" assertions="23" time="0.020398"/>
+        <testcase name="FR-LED-01 FR-LED-02 FR-LED-04 V-05 seeded month trial balance balances and P&amp;L matches hand calculation" file="tests/Feature/Ledger/LedgerVerificationTest.php::FR-LED-01 FR-LED-02 FR-LED-04 V-05 seeded month trial balance balances and P&amp;L matches hand calculation" class="Tests\Feature\Ledger\LedgerVerificationTest" classname="Tests.Feature.Ledger.LedgerVerificationTest" assertions="18" time="0.033495"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Notifications\NotificationsTest" file="tests/Feature/Notifications/NotificationsTest.php" tests="5" assertions="52" errors="0" failures="0" skipped="0" time="0.105998">
+        <testcase name="FR-NTF-01 shopper receives branded order confirmation, lifecycle, and shipped emails with courier and tracking URL" file="tests/Feature/Notifications/NotificationsTest.php::FR-NTF-01 shopper receives branded order confirmation, lifecycle, and shipped emails with courier and tracking URL" class="Tests\Feature\Notifications\NotificationsTest" classname="Tests.Feature.Notifications.NotificationsTest" assertions="11" time="0.023239"/>
+        <testcase name="FR-NTF-02 shopper order emails render bilingual AR/EN copy and RTL/LTR direction based on locale" file="tests/Feature/Notifications/NotificationsTest.php::FR-NTF-02 shopper order emails render bilingual AR/EN copy and RTL/LTR direction based on locale" class="Tests\Feature\Notifications\NotificationsTest" classname="Tests.Feature.Notifications.NotificationsTest" assertions="5" time="0.018377"/>
+        <testcase name="FR-NTF-03 diagnostic test email includes store name, timestamp, sender diagnostics, and logs activity" file="tests/Feature/Notifications/NotificationsTest.php::FR-NTF-03 diagnostic test email includes store name, timestamp, sender diagnostics, and logs activity" class="Tests\Feature\Notifications\NotificationsTest" classname="Tests.Feature.Notifications.NotificationsTest" assertions="6" time="0.009990"/>
+        <testcase name="FR-NTF-04 owner alerts persist store-scoped alerts, email only owners, and support listing and marking read" file="tests/Feature/Notifications/NotificationsTest.php::FR-NTF-04 owner alerts persist store-scoped alerts, email only owners, and support listing and marking read" class="Tests\Feature\Notifications\NotificationsTest" classname="Tests.Feature.Notifications.NotificationsTest" assertions="16" time="0.015327"/>
+        <testcase name="FR-NTF-05 click-to-WhatsApp URL normalizes Egyptian phone formats and prefills bilingual order updates" file="tests/Feature/Notifications/NotificationsTest.php::FR-NTF-05 click-to-WhatsApp URL normalizes Egyptian phone formats and prefills bilingual order updates" class="Tests\Feature\Notifications\NotificationsTest" classname="Tests.Feature.Notifications.NotificationsTest" assertions="14" time="0.039065"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Orders\OrderStatusTest" file="tests/Feature/Orders/OrderStatusTest.php" tests="15" assertions="157" errors="0" failures="0" skipped="0" time="0.401497">
+        <testcase name="FR-ORD-04 staff take a manual order: prices snapshot, stock comes off, shopper is saved" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-04 staff take a manual order: prices snapshot, stock comes off, shopper is saved" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="17" time="0.018005"/>
+        <testcase name="FR-ORD-04 a second order from the same phone joins the same customer and numbers go up" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-04 a second order from the same phone joins the same customer and numbers go up" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="5" time="0.022856"/>
+        <testcase name="FR-ORD-04 an order cannot take more than is in stock" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-04 an order cannot take more than is in stock" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="4" time="0.013335"/>
+        <testcase name="FR-ORD-01 orders follow the allowed status moves only" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-01 orders follow the allowed status moves only" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="9" time="0.049091"/>
+        <testcase name="FR-ORD-02 every status change is logged with who did it, and the shopper is emailed on shipped" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-02 every status change is logged with who did it, and the shopper is emailed on shipped" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="6" time="0.032261"/>
+        <testcase name="FR-ORD-03 cancelling an order puts its items back on the shelf, once" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-03 cancelling an order puts its items back on the shelf, once" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="7" time="0.025838"/>
+        <testcase name="FR-ORD-03 a returned order restocks too" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-03 a returned order restocks too" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="4" time="0.028947"/>
+        <testcase name="FR-ORD-10 bulk status moves the orders that can and skips the rest" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-10 bulk status moves the orders that can and skips the rest" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="5" time="0.034974"/>
+        <testcase name="FR-ORD-10 orders export to CSV with a BOM so Arabic names survive Excel" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-10 orders export to CSV with a BOM so Arabic names survive Excel" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="7" time="0.025103"/>
+        <testcase name="FR-ORD-07 FR-ORD-11 courier, tracking link, notes and tags are saved" file="tests/Feature/Orders/OrderStatusTest.php::FR-ORD-07 FR-ORD-11 courier, tracking link, notes and tags are saved" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="9" time="0.029051"/>
+        <testcase name="the orders list filters and searches, and the detail page shows next steps" file="tests/Feature/Orders/OrderStatusTest.php::the orders list filters and searches, and the detail page shows next steps" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="48" time="0.041431"/>
+        <testcase name="the home page shows today's sales and what is waiting to ship" file="tests/Feature/Orders/OrderStatusTest.php::the home page shows today's sales and what is waiting to ship" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="15" time="0.023229"/>
+        <testcase name="customers list and phone lookup" file="tests/Feature/Orders/OrderStatusTest.php::customers list and phone lookup" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="16" time="0.025583"/>
+        <testcase name="an accountant can read orders but not change them" file="tests/Feature/Orders/OrderStatusTest.php::an accountant can read orders but not change them" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="3" time="0.018254"/>
+        <testcase name="another store's order is a 404" file="tests/Feature/Orders/OrderStatusTest.php::another store's order is a 404" class="Tests\Feature\Orders\OrderStatusTest" classname="Tests.Feature.Orders.OrderStatusTest" assertions="2" time="0.013538"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Orders\OrdersWave1Test" file="tests/Feature/Orders/OrdersWave1Test.php" tests="7" assertions="84" errors="0" failures="0" skipped="0" time="0.172110">
+        <testcase name="FR-ORD-01 partial refund posts a balanced journal entry without changing order status" file="tests/Feature/Orders/OrdersWave1Test.php::FR-ORD-01 partial refund posts a balanced journal entry without changing order status" class="Tests\Feature\Orders\OrdersWave1Test" classname="Tests.Feature.Orders.OrdersWave1Test" assertions="13" time="0.039502"/>
+        <testcase name="FR-ORD-05 public order tracking matches by order number + phone or email, hides internal notes, and rejects mismatch" file="tests/Feature/Orders/OrdersWave1Test.php::FR-ORD-05 public order tracking matches by order number + phone or email, hides internal notes, and rejects mismatch" class="Tests\Feature\Orders\OrdersWave1Test" classname="Tests.Feature.Orders.OrdersWave1Test" assertions="13" time="0.023918"/>
+        <testcase name="FR-ORD-06 shipping zones CRUD per governorate with rate, delivery days, display order, and delivery estimate" file="tests/Feature/Orders/OrdersWave1Test.php::FR-ORD-06 shipping zones CRUD per governorate with rate, delivery days, display order, and delivery estimate" class="Tests\Feature\Orders\OrdersWave1Test" classname="Tests.Feature.Orders.OrdersWave1Test" assertions="12" time="0.011818"/>
+        <testcase name="FR-ORD-08 shopper return request on delivered order approved by owner restocks items and posts refund to ledger" file="tests/Feature/Orders/OrdersWave1Test.php::FR-ORD-08 shopper return request on delivered order approved by owner restocks items and posts refund to ledger" class="Tests\Feature\Orders\OrdersWave1Test" classname="Tests.Feature.Orders.OrdersWave1Test" assertions="17" time="0.037453"/>
+        <testcase name="FR-ORD-08 owner can reject a pending return request without restocking or posting a refund" file="tests/Feature/Orders/OrdersWave1Test.php::FR-ORD-08 owner can reject a pending return request without restocking or posting a refund" class="Tests\Feature\Orders\OrdersWave1Test" classname="Tests.Feature.Orders.OrdersWave1Test" assertions="5" time="0.026650"/>
+        <testcase name="FR-ORD-09 invoice and packing slip data and HTML include order details and exclude internal notes" file="tests/Feature/Orders/OrdersWave1Test.php::FR-ORD-09 invoice and packing slip data and HTML include order details and exclude internal notes" class="Tests\Feature\Orders\OrdersWave1Test" classname="Tests.Feature.Orders.OrdersWave1Test" assertions="19" time="0.014126"/>
+        <testcase name="FR-ORD-12 orders export produces UTF-8 BOM CSV with Arabic names intact" file="tests/Feature/Orders/OrdersWave1Test.php::FR-ORD-12 orders export produces UTF-8 BOM CSV with Arabic names intact" class="Tests\Feature\Orders\OrdersWave1Test" classname="Tests.Feature.Orders.OrdersWave1Test" assertions="5" time="0.018643"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Platform\CreateStoreTest" file="tests/Feature/Platform/CreateStoreTest.php" tests="10" assertions="71" errors="0" failures="0" skipped="0" time="0.147733">
+        <testcase name="FR-ONB-01 the landing page offers one create-your-store form to guests" file="tests/Feature/Platform/CreateStoreTest.php::FR-ONB-01 the landing page offers one create-your-store form to guests" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="12" time="0.011387"/>
+        <testcase name="FR-ONB-01 submitting the form creates the account and the store together" file="tests/Feature/Platform/CreateStoreTest.php::FR-ONB-01 submitting the form creates the account and the store together" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="9" time="0.021966"/>
+        <testcase name="FR-ONB-03 the owner lands inside the new store dashboard right away" file="tests/Feature/Platform/CreateStoreTest.php::FR-ONB-03 the owner lands inside the new store dashboard right away" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="19" time="0.024115"/>
+        <testcase name="FR-ONB-02 reserved and taken addresses are refused" file="tests/Feature/Platform/CreateStoreTest.php::FR-ONB-02 reserved and taken addresses are refused" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="7" time="0.012712"/>
+        <testcase name="FR-ONB-02 the address check answers as the owner types, with suggestions when taken" file="tests/Feature/Platform/CreateStoreTest.php::FR-ONB-02 the address check answers as the owner types, with suggestions when taken" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="5" time="0.009757"/>
+        <testcase name="FR-ONB-07 the verification email goes out in the background" file="tests/Feature/Platform/CreateStoreTest.php::FR-ONB-07 the verification email goes out in the background" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="2" time="0.011319"/>
+        <testcase name="FR-ONB-07 an unverified owner can build but cannot publish" file="tests/Feature/Platform/CreateStoreTest.php::FR-ONB-07 an unverified owner can build but cannot publish" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="6" time="0.020384"/>
+        <testcase name="FR-ONB-08 a signed-in owner creates another store with the same account and switches" file="tests/Feature/Platform/CreateStoreTest.php::FR-ONB-08 a signed-in owner creates another store with the same account and switches" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="9" time="0.012968"/>
+        <testcase name="FR-ONB-08 users cannot switch into a store they do not belong to" file="tests/Feature/Platform/CreateStoreTest.php::FR-ONB-08 users cannot switch into a store they do not belong to" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="1" time="0.014542"/>
+        <testcase name="FR-ACC-07 there is no separate sign-up page" file="tests/Feature/Platform/CreateStoreTest.php::FR-ACC-07 there is no separate sign-up page" class="Tests\Feature\Platform\CreateStoreTest" classname="Tests.Feature.Platform.CreateStoreTest" assertions="1" time="0.008582"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Platform\DashboardSectionsTest" file="tests/Feature/Platform/DashboardSectionsTest.php" tests="29" assertions="287" errors="0" failures="0" skipped="0" time="0.580877">
+        <testsuite name="owners can open every dashboard area" tests="23" assertions="230" errors="0" failures="0" skipped="0" time="0.388794">
+          <testcase name="owners can open every dashboard area with data set &quot;('/approvals', 'approvals/index')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/approvals', 'approvals/index')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.015277"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/categories', 'categories/index')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/categories', 'categories/index')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.014124"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/inventory', 'products/inventory')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/inventory', 'products/inventory')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.013466"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/returns', 'orders/returns')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/returns', 'orders/returns')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.013746"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/analytics', 'analytics/index')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/analytics', 'analytics/index')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.014780"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/marketing', 'marketing/index')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/marketing', 'marketing/index')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.017630"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/marketing/campaigns', 'marketing/campaigns')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/marketing/campaigns', 'marketing/campaigns')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.013687"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/marketing/discounts', 'marketing/discounts')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/marketing/discounts', 'marketing/discounts')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.013453"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/marketing/abandoned', 'marketing/abandoned')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/marketing/abandoned', 'marketing/abandoned')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.013895"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/seo', 'seo/index')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/seo', 'seo/index')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.015018"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/builder', 'builder/editor')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/builder', 'builder/editor')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.023756"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/builder/theme', 'builder/theme')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/builder/theme', 'builder/theme')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.017831"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/builder/media', 'builder/media')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/builder/media', 'builder/media')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.013479"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/finance', 'finance/index')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/finance', 'finance/index')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.026920"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/finance/reports', 'finance/reports')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/finance/reports', 'finance/reports')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.021200"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/finance/expenses', 'finance/expenses')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/finance/expenses', 'finance/expenses')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.021389"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/finance/budgets', 'finance/budgets')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/finance/budgets', 'finance/budgets')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.023465"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/finance/ledger', 'finance/ledger')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/finance/ledger', 'finance/ledger')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.022090"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/settings/payments', 'settings/payments')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/settings/payments', 'settings/payments')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.018398"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/settings/shipping', 'settings/shipping')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/settings/shipping', 'settings/shipping')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.014058"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/settings/domain', 'settings/domain')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/settings/domain', 'settings/domain')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.013562"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/settings/notifications', 'settings/notifications')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/settings/notifications', 'settings/notifications')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.013965"/>
+          <testcase name="owners can open every dashboard area with data set &quot;('/settings/accessibility', 'settings/accessibility')&quot;" file="tests/Feature/Platform/DashboardSectionsTest.php::owners can open every dashboard area with data set &quot;('/settings/accessibility', 'settings/accessibility')&quot;" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.013603"/>
+        </testsuite>
+        <testcase name="FR-ACC-03 previews follow the permission matrix: staff see neither money nor marketing" file="tests/Feature/Platform/DashboardSectionsTest.php::FR-ACC-03 previews follow the permission matrix: staff see neither money nor marketing" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="11" time="0.036173"/>
+        <testcase name="a route listing several permissions lets in a member with any one of them" file="tests/Feature/Platform/DashboardSectionsTest.php::a route listing several permissions lets in a member with any one of them" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="5" time="0.043688"/>
+        <testcase name="managers reach finance and budgets, but not the owner-only payment settings" file="tests/Feature/Platform/DashboardSectionsTest.php::managers reach finance and budgets, but not the owner-only payment settings" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="3" time="0.041053"/>
+        <testcase name="home &quot;This week&quot; sums the last 7 Cairo days and compares them with the 7 before" file="tests/Feature/Platform/DashboardSectionsTest.php::home &quot;This week&quot; sums the last 7 Cairo days and compares them with the 7 before" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="21" time="0.028930"/>
+        <testcase name="home &quot;This week&quot; stays empty until the store has a sale" file="tests/Feature/Platform/DashboardSectionsTest.php::home &quot;This week&quot; stays empty until the store has a sale" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="10" time="0.015705"/>
+        <testcase name="translations are sent once per language, not with every click" file="tests/Feature/Platform/DashboardSectionsTest.php::translations are sent once per language, not with every click" class="Tests\Feature\Platform\DashboardSectionsTest" classname="Tests.Feature.Platform.DashboardSectionsTest" assertions="7" time="0.026534"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Platform\MustFrClosureTest" file="tests/Feature/Platform/MustFrClosureTest.php" tests="9" assertions="73" errors="0" failures="0" skipped="0" time="0.125995">
+        <testcase name="FR-CAT-08 ImageService generates WebP/AVIF srcset, lazy-loaded picture markup, and responsive disk variants" file="tests/Feature/Platform/MustFrClosureTest.php::FR-CAT-08 ImageService generates WebP/AVIF srcset, lazy-loaded picture markup, and responsive disk variants" class="Tests\Feature\Platform\MustFrClosureTest" classname="Tests.Feature.Platform.MustFrClosureTest" assertions="14" time="0.011089"/>
+        <testcase name="FR-CAT-14 maintenance mode returns 503 with custom message to guests while signed-in store staff see 200" file="tests/Feature/Platform/MustFrClosureTest.php::FR-CAT-14 maintenance mode returns 503 with custom message to guests while signed-in store staff see 200" class="Tests\Feature\Platform\MustFrClosureTest" classname="Tests.Feature.Platform.MustFrClosureTest" assertions="5" time="0.013667"/>
+        <testcase name="FR-ACC-01 shoppers register with email/password or sign in with Google without creating a store" file="tests/Feature/Platform/MustFrClosureTest.php::FR-ACC-01 shoppers register with email/password or sign in with Google without creating a store" class="Tests\Feature\Platform\MustFrClosureTest" classname="Tests.Feature.Platform.MustFrClosureTest" assertions="9" time="0.008950"/>
+        <testcase name="FR-ACC-02 shopper account overview returns order history, saved addresses, and return requests for the current store" file="tests/Feature/Platform/MustFrClosureTest.php::FR-ACC-02 shopper account overview returns order history, saved addresses, and return requests for the current store" class="Tests\Feature\Platform\MustFrClosureTest" classname="Tests.Feature.Platform.MustFrClosureTest" assertions="8" time="0.015319"/>
+        <testcase name="FR-ONB-05 BuildInitialStoreDraft queues asynchronously and builds a draft homepage preview on execution" file="tests/Feature/Platform/MustFrClosureTest.php::FR-ONB-05 BuildInitialStoreDraft queues asynchronously and builds a draft homepage preview on execution" class="Tests\Feature\Platform\MustFrClosureTest" classname="Tests.Feature.Platform.MustFrClosureTest" assertions="6" time="0.012720"/>
+        <testcase name="FR-LED-08 ledger reports export produces Excel UTF-8 BOM CSV and printable PDF/HTML" file="tests/Feature/Platform/MustFrClosureTest.php::FR-LED-08 ledger reports export produces Excel UTF-8 BOM CSV and printable PDF/HTML" class="Tests\Feature\Platform\MustFrClosureTest" classname="Tests.Feature.Platform.MustFrClosureTest" assertions="10" time="0.020526"/>
+        <testcase name="FR-LED-09 FR-LED-10 ledger enforces consistent COGS valuation on shipment and COD revenue recognition on delivery" file="tests/Feature/Platform/MustFrClosureTest.php::FR-LED-09 FR-LED-10 ledger enforces consistent COGS valuation on shipment and COD revenue recognition on delivery" class="Tests\Feature\Platform\MustFrClosureTest" classname="Tests.Feature.Platform.MustFrClosureTest" assertions="7" time="0.030831"/>
+        <testcase name="FR-LED-11 FR-LED-12 money is EGP-only, stored as integer piasters, and rounded half-up once per line" file="tests/Feature/Platform/MustFrClosureTest.php::FR-LED-11 FR-LED-12 money is EGP-only, stored as integer piasters, and rounded half-up once per line" class="Tests\Feature\Platform\MustFrClosureTest" classname="Tests.Feature.Platform.MustFrClosureTest" assertions="8" time="0.006374"/>
+        <testcase name="FR-SEO-21 CustomDomainService normalizes canonical host and resolves HTTP-&gt;HTTPS and www&lt;-&gt;non-www redirects" file="tests/Feature/Platform/MustFrClosureTest.php::FR-SEO-21 CustomDomainService normalizes canonical host and resolves HTTP-&gt;HTTPS and www&lt;-&gt;non-www redirects" class="Tests\Feature\Platform\MustFrClosureTest" classname="Tests.Feature.Platform.MustFrClosureTest" assertions="6" time="0.006520"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Platform\OnboardingTest" file="tests/Feature/Platform/OnboardingTest.php" tests="4" assertions="42" errors="0" failures="0" skipped="0" time="0.066581">
+        <testcase name="FR-ONB-04 the owner answers up to three optional questions and the Store Builder is told" file="tests/Feature/Platform/OnboardingTest.php::FR-ONB-04 the owner answers up to three optional questions and the Store Builder is told" class="Tests\Feature\Platform\OnboardingTest" classname="Tests.Feature.Platform.OnboardingTest" assertions="16" time="0.020896"/>
+        <testcase name="FR-ONB-04 every question can be skipped" file="tests/Feature/Platform/OnboardingTest.php::FR-ONB-04 every question can be skipped" class="Tests\Feature\Platform\OnboardingTest" classname="Tests.Feature.Platform.OnboardingTest" assertions="6" time="0.015050"/>
+        <testcase name="FR-ONB-04 the language answer must be Arabic or English" file="tests/Feature/Platform/OnboardingTest.php::FR-ONB-04 the language answer must be Arabic or English" class="Tests\Feature\Platform\OnboardingTest" classname="Tests.Feature.Platform.OnboardingTest" assertions="2" time="0.015242"/>
+        <testcase name="FR-ONB-10 the dashboard shows the setup checklist with the next step" file="tests/Feature/Platform/OnboardingTest.php::FR-ONB-10 the dashboard shows the setup checklist with the next step" class="Tests\Feature\Platform\OnboardingTest" classname="Tests.Feature.Platform.OnboardingTest" assertions="18" time="0.015394"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Platform\OwnerAccessTest" file="tests/Feature/Platform/OwnerAccessTest.php" tests="4" assertions="16" errors="0" failures="0" skipped="0" time="0.048026">
+        <testcase name="FR-ONB-06 a signed-in member sees their opening-soon store; strangers see the opening-soon page" file="tests/Feature/Platform/OwnerAccessTest.php::FR-ONB-06 a signed-in member sees their opening-soon store; strangers see the opening-soon page" class="Tests\Feature\Platform\OwnerAccessTest" classname="Tests.Feature.Platform.OwnerAccessTest" assertions="6" time="0.015805"/>
+        <testcase name="user:verify-email verifies an account so its owner can publish" file="tests/Feature/Platform/OwnerAccessTest.php::user:verify-email verifies an account so its owner can publish" class="Tests\Feature\Platform\OwnerAccessTest" classname="Tests.Feature.Platform.OwnerAccessTest" assertions="3" time="0.008683"/>
+        <testcase name="resending the verification email says so when mail cannot be sent" file="tests/Feature/Platform/OwnerAccessTest.php::resending the verification email says so when mail cannot be sent" class="Tests\Feature\Platform\OwnerAccessTest" classname="Tests.Feature.Platform.OwnerAccessTest" assertions="2" time="0.011939"/>
+        <testcase name="FR-ONB-01 with no outgoing mail set up, accounts count as verified and owners can publish" file="tests/Feature/Platform/OwnerAccessTest.php::FR-ONB-01 with no outgoing mail set up, accounts count as verified and owners can publish" class="Tests\Feature\Platform\OwnerAccessTest" classname="Tests.Feature.Platform.OwnerAccessTest" assertions="5" time="0.011600"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Platform\PlatformAdminTest" file="tests/Feature/Platform/PlatformAdminTest.php" tests="4" assertions="37" errors="0" failures="0" skipped="0" time="0.055721">
+        <testcase name="FR-ACC-08 platform admins list stores with usage" file="tests/Feature/Platform/PlatformAdminTest.php::FR-ACC-08 platform admins list stores with usage" class="Tests\Feature\Platform\PlatformAdminTest" classname="Tests.Feature.Platform.PlatformAdminTest" assertions="28" time="0.019638"/>
+        <testcase name="FR-ACC-08 platform admins suspend and restore stores, and it is logged" file="tests/Feature/Platform/PlatformAdminTest.php::FR-ACC-08 platform admins suspend and restore stores, and it is logged" class="Tests\Feature\Platform\PlatformAdminTest" classname="Tests.Feature.Platform.PlatformAdminTest" assertions="6" time="0.017000"/>
+        <testcase name="FR-ACC-08 store owners are not platform admins" file="tests/Feature/Platform/PlatformAdminTest.php::FR-ACC-08 store owners are not platform admins" class="Tests\Feature\Platform\PlatformAdminTest" classname="Tests.Feature.Platform.PlatformAdminTest" assertions="1" time="0.010097"/>
+        <testcase name="FR-ACC-08 a platform admin with no store of their own lands on the admin page" file="tests/Feature/Platform/PlatformAdminTest.php::FR-ACC-08 a platform admin with no store of their own lands on the admin page" class="Tests\Feature\Platform\PlatformAdminTest" classname="Tests.Feature.Platform.PlatformAdminTest" assertions="2" time="0.008986"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Platform\PublicStorageTest" file="tests/Feature/Platform/PublicStorageTest.php" tests="1" assertions="6" errors="0" failures="0" skipped="0" time="0.011628">
+        <testcase name="uploaded images load even when the host could not create the public/storage link" file="tests/Feature/Platform/PublicStorageTest.php::uploaded images load even when the host could not create the public/storage link" class="Tests\Feature\Platform\PublicStorageTest" classname="Tests.Feature.Platform.PublicStorageTest" assertions="6" time="0.011628"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Platform\StorefrontTest" file="tests/Feature/Platform/StorefrontTest.php" tests="6" assertions="34" errors="0" failures="0" skipped="0" time="0.085216">
+        <testcase name="FR-ONB-06 a new store shows an opening-soon page until it is published" file="tests/Feature/Platform/StorefrontTest.php::FR-ONB-06 a new store shows an opening-soon page until it is published" class="Tests\Feature\Platform\StorefrontTest" classname="Tests.Feature.Platform.StorefrontTest" assertions="6" time="0.012487"/>
+        <testcase name="FR-ONB-06 the store password unlocks the opening-soon page" file="tests/Feature/Platform/StorefrontTest.php::FR-ONB-06 the store password unlocks the opening-soon page" class="Tests\Feature\Platform\StorefrontTest" classname="Tests.Feature.Platform.StorefrontTest" assertions="5" time="0.016088"/>
+        <testcase name="FR-ONB-06 the owner previews the draft store through a signed link" file="tests/Feature/Platform/StorefrontTest.php::FR-ONB-06 the owner previews the draft store through a signed link" class="Tests\Feature\Platform\StorefrontTest" classname="Tests.Feature.Platform.StorefrontTest" assertions="6" time="0.016454"/>
+        <testcase name="FR-ACC-08 a suspended store is unavailable to shoppers" file="tests/Feature/Platform/StorefrontTest.php::FR-ACC-08 a suspended store is unavailable to shoppers" class="Tests\Feature\Platform\StorefrontTest" classname="Tests.Feature.Platform.StorefrontTest" assertions="2" time="0.012746"/>
+        <testcase name="FR-CAT-15 FR-SEO-22 storefront pages set lang and dir, defaulting to the store language" file="tests/Feature/Platform/StorefrontTest.php::FR-CAT-15 FR-SEO-22 storefront pages set lang and dir, defaulting to the store language" class="Tests\Feature\Platform\StorefrontTest" classname="Tests.Feature.Platform.StorefrontTest" assertions="4" time="0.015050"/>
+        <testcase name="FR-ONB-02 unknown and reserved subdomains are never storefronts" file="tests/Feature/Platform/StorefrontTest.php::FR-ONB-02 unknown and reserved subdomains are never storefronts" class="Tests\Feature\Platform\StorefrontTest" classname="Tests.Feature.Platform.StorefrontTest" assertions="11" time="0.012391"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Reliability\ReliabilityAndOpsTest" file="tests/Feature/Reliability/ReliabilityAndOpsTest.php" tests="3" assertions="40" errors="0" failures="0" skipped="0" time="0.220035">
+        <testcase name="V-13 NFR-REL-05 NFR-REL-06 backup and restore drill preserves stores, products, orders, and balanced journal entries within RTO" file="tests/Feature/Reliability/ReliabilityAndOpsTest.php::V-13 NFR-REL-05 NFR-REL-06 backup and restore drill preserves stores, products, orders, and balanced journal entries within RTO" class="Tests\Feature\Reliability\ReliabilityAndOpsTest" classname="Tests.Feature.Reliability.ReliabilityAndOpsTest" assertions="7" time="0.202734"/>
+        <testcase name="V-16 NFR-MNT-01 NFR-MNT-03 NFR-REL-01 fresh install schema and production config defaults audit" file="tests/Feature/Reliability/ReliabilityAndOpsTest.php::V-16 NFR-MNT-01 NFR-MNT-03 NFR-REL-01 fresh install schema and production config defaults audit" class="Tests\Feature\Reliability\ReliabilityAndOpsTest" classname="Tests.Feature.Reliability.ReliabilityAndOpsTest" assertions="20" time="0.008388"/>
+        <testcase name="V-18 NFR-REL-07 NFR-OPS-01 NFR-OPS-02 health monitor endpoint and email authentication policy checks pass" file="tests/Feature/Reliability/ReliabilityAndOpsTest.php::V-18 NFR-REL-07 NFR-OPS-01 NFR-OPS-02 health monitor endpoint and email authentication policy checks pass" class="Tests\Feature\Reliability\ReliabilityAndOpsTest" classname="Tests.Feature.Reliability.ReliabilityAndOpsTest" assertions="13" time="0.008913"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Security\RateLimitScopeTest" file="tests/Feature/Security/RateLimitScopeTest.php" tests="2" assertions="34" errors="0" failures="2" skipped="0" time="0.102233">
+        <testcase name="FR-ONB-02 FR-ONB-03 typing a store address does not use up the create-store limit" file="tests/Feature/Security/RateLimitScopeTest.php::FR-ONB-02 FR-ONB-03 typing a store address does not use up the create-store limit" class="Tests\Feature\Security\RateLimitScopeTest" classname="Tests.Feature.Security.RateLimitScopeTest" assertions="13" time="0.017842">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">FR-ONB-02 FR-ONB-03 typing a store address does not use up the create-store limitExpecting 429 not to be 429.
+at tests/Feature/Security/RateLimitScopeTest.php:21</failure>
+        </testcase>
+        <testcase name="FR-PAY-01 shoppers on one store do not block checkout on another store behind the same IP" file="tests/Feature/Security/RateLimitScopeTest.php::FR-PAY-01 shoppers on one store do not block checkout on another store behind the same IP" class="Tests\Feature\Security\RateLimitScopeTest" classname="Tests.Feature.Security.RateLimitScopeTest" assertions="21" time="0.084391">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">FR-PAY-01 shoppers on one store do not block checkout on another store behind the same IPExpecting 429 not to be 429.
+at tests/Feature/Security/RateLimitScopeTest.php:44</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="Tests\Feature\Security\SecurityHardeningTest" file="tests/Feature/Security/SecurityHardeningTest.php" tests="4" assertions="260" errors="0" failures="0" skipped="0" time="0.067160">
+        <testcase name="V-11 NFR-SEC-05 prompt injection payloads cannot trigger unapproved acts, leak cross-store data, or bypass PII masking" file="tests/Feature/Security/SecurityHardeningTest.php::V-11 NFR-SEC-05 prompt injection payloads cannot trigger unapproved acts, leak cross-store data, or bypass PII masking" class="Tests\Feature\Security\SecurityHardeningTest" classname="Tests.Feature.Security.SecurityHardeningTest" assertions="22" time="0.013627"/>
+        <testcase name="V-11 NFR-SEC-05 tenant cache keys are isolated between Store A and Store B" file="tests/Feature/Security/SecurityHardeningTest.php::V-11 NFR-SEC-05 tenant cache keys are isolated between Store A and Store B" class="Tests\Feature\Security\SecurityHardeningTest" classname="Tests.Feature.Security.SecurityHardeningTest" assertions="5" time="0.007482"/>
+        <testcase name="V-11 NFR-SEC-01 responses include required security headers" file="tests/Feature/Security/SecurityHardeningTest.php::V-11 NFR-SEC-01 responses include required security headers" class="Tests\Feature\Security\SecurityHardeningTest" classname="Tests.Feature.Security.SecurityHardeningTest" assertions="17" time="0.018575"/>
+        <testcase name="V-11 NFR-SEC-06 NFR-SEC-08 NFR-SEC-10 NFR-SEC-15 PermissionMatrix enforces SRS §7.2 boundaries for all four roles" file="tests/Feature/Security/SecurityHardeningTest.php::V-11 NFR-SEC-06 NFR-SEC-08 NFR-SEC-10 NFR-SEC-15 PermissionMatrix enforces SRS §7.2 boundaries for all four roles" class="Tests\Feature\Security\SecurityHardeningTest" classname="Tests.Feature.Security.SecurityHardeningTest" assertions="216" time="0.027476"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\Seo\SeoTest" file="tests/Feature/Seo/SeoTest.php" tests="12" assertions="130" errors="0" failures="0" skipped="0" time="0.102507">
+        <testcase name="FR-SEO-01 generates readable Arabic and English slugs and localized URLs" file="tests/Feature/Seo/SeoTest.php::FR-SEO-01 generates readable Arabic and English slugs and localized URLs" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="5" time="0.006828"/>
+        <testcase name="FR-SEO-02 FR-SEO-06 FR-SEO-08 builds meta tags with length limits, Open Graph, Twitter cards, and private noindex" file="tests/Feature/Seo/SeoTest.php::FR-SEO-02 FR-SEO-06 FR-SEO-08 builds meta tags with length limits, Open Graph, Twitter cards, and private noindex" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="15" time="0.007034"/>
+        <testcase name="FR-SEO-03 strips filter, sort, utm, fbclid, and gclid parameters from canonical URLs" file="tests/Feature/Seo/SeoTest.php::FR-SEO-03 strips filter, sort, utm, fbclid, and gclid parameters from canonical URLs" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="1" time="0.006229"/>
+        <testcase name="FR-SEO-04 generates ar, en, and x-default hreflang links" file="tests/Feature/Seo/SeoTest.php::FR-SEO-04 generates ar, en, and x-default hreflang links" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="1" time="0.006308"/>
+        <testcase name="FR-SEO-05 FR-SEO-09 generates valid bilingual XML sitemap with live products, images, categories, and static pages" file="tests/Feature/Seo/SeoTest.php::FR-SEO-05 FR-SEO-09 generates valid bilingual XML sitemap with live products, images, categories, and static pages" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="15" time="0.010039"/>
+        <testcase name="FR-SEO-06 generates robots.txt linking sitemap and disallowing private paths" file="tests/Feature/Seo/SeoTest.php::FR-SEO-06 generates robots.txt linking sitemap and disallowing private paths" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="10" time="0.011894"/>
+        <testcase name="FR-SEO-15 generates llms.txt structured Markdown summary for AI search tools" file="tests/Feature/Seo/SeoTest.php::FR-SEO-15 generates llms.txt structured Markdown summary for AI search tools" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="8" time="0.008091"/>
+        <testcase name="FR-SEO-07 FR-SEO-10 builds JSON-LD for Organization, WebSite, Product with EGP Offer and reviews, Breadcrumbs, and FAQPage" file="tests/Feature/Seo/SeoTest.php::FR-SEO-07 FR-SEO-10 builds JSON-LD for Organization, WebSite, Product with EGP Offer and reviews, Breadcrumbs, and FAQPage" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="24" time="0.008396"/>
+        <testcase name="FR-SEO-16 generates Google Merchant RSS 2.0 XML and Meta Catalog TSV feeds" file="tests/Feature/Seo/SeoTest.php::FR-SEO-16 generates Google Merchant RSS 2.0 XML and Meta Catalog TSV feeds" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="12" time="0.008899"/>
+        <testcase name="FR-SEO-12 FR-SEO-23 FR-SEO-24 manages automatic and manual redirects, tracks hits, and aggregates 404 logs" file="tests/Feature/Seo/SeoTest.php::FR-SEO-12 FR-SEO-23 FR-SEO-24 manages automatic and manual redirects, tracks hits, and aggregates 404 logs" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="14" time="0.011504"/>
+        <testcase name="FR-SEO-13 FR-SEO-19 audits on-page SEO checks and computes 0..100 score" file="tests/Feature/Seo/SeoTest.php::FR-SEO-13 FR-SEO-19 audits on-page SEO checks and computes 0..100 score" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="15" time="0.006902"/>
+        <testcase name="V-06 end-to-end SEO engine verification across sitemap, feeds, JSON-LD, redirects, and tenant isolation" file="tests/Feature/Seo/SeoTest.php::V-06 end-to-end SEO engine verification across sitemap, feeds, JSON-LD, redirects, and tenant isolation" class="Tests\Feature\Seo\SeoTest" classname="Tests.Feature.Seo.SeoTest" assertions="10" time="0.010383"/>
+      </testsuite>
+    </testsuite>
+    <testsuite name="Isolation" tests="2" assertions="154" errors="0" failures="0" skipped="0" time="0.090054">
+      <testsuite name="Tests\Isolation\StoreIsolationTest" file="tests/Isolation/StoreIsolationTest.php" tests="2" assertions="154" errors="0" failures="0" skipped="0" time="0.090054">
+        <testcase name="NFR-SEC-05 no store-owned table can be read across stores" file="tests/Isolation/StoreIsolationTest.php::NFR-SEC-05 no store-owned table can be read across stores" class="Tests\Isolation\StoreIsolationTest" classname="Tests.Isolation.StoreIsolationTest" assertions="103" time="0.067626"/>
+        <testcase name="NFR-SEC-05 every table with a store_id has a model that is scoped" file="tests/Isolation/StoreIsolationTest.php::NFR-SEC-05 every table with a store_id has a model that is scoped" class="Tests\Isolation\StoreIsolationTest" classname="Tests.Isolation.StoreIsolationTest" assertions="51" time="0.022427"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

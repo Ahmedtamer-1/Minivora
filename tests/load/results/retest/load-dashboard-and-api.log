@@ -1,0 +1,38 @@
+
+     ✓ owner session available
+     ✓ subdomain API answers
+
+     █ setup
+
+       ✓ owner login succeeded
+
+     █ Authenticated_Dashboard_Pages
+
+       ✓ dashboard_home renders
+       ✓ dashboard_products renders
+       ✓ dashboard_orders renders
+       ✓ dashboard_analytics renders
+       ✓ dashboard_finance renders
+       ✓ dashboard_finance_reports renders
+
+   ✓ checks...........................: 100.00% 2258 out of 2258
+     data_received....................: 296 MB  1.6 MB/s
+     data_sent........................: 1.8 MB  9.9 kB/s
+     group_duration...................: avg=6.23s    min=4.48s    med=6.24s    max=8.14s    p(90)=7.02s    p(95)=7.29s   
+     http_req_blocked.................: avg=240.69µs min=68.22µs  med=223.36µs max=3.5ms    p(90)=318.06µs p(95)=360.59µs
+     http_req_connecting..............: avg=160.81µs min=37.17µs  med=144.71µs max=3.12ms   p(90)=217.95µs p(95)=248.47µs
+     http_req_duration................: avg=39.12ms  min=10.18ms  med=31.38ms  max=217.69ms p(90)=70.23ms  p(95)=86.18ms 
+       { expected_response:true }.....: avg=39.12ms  min=10.18ms  med=31.38ms  max=217.69ms p(90)=70.23ms  p(95)=86.18ms 
+   ✓ http_req_failed..................: 0.00%   0 out of 2249
+     http_req_receiving...............: avg=779.88µs min=270.55µs med=715.79µs max=4.29ms   p(90)=1.05ms   p(95)=1.35ms  
+     http_req_sending.................: avg=49.84µs  min=11.01µs  med=48.25µs  max=305.92µs p(90)=75.84µs  p(95)=86.03µs 
+     http_req_tls_handshaking.........: avg=0s       min=0s       med=0s       max=0s       p(90)=0s       p(95)=0s      
+     http_req_waiting.................: avg=38.29ms  min=9.64ms   med=30.56ms  max=216.76ms p(90)=68.77ms  p(95)=85.44ms 
+     http_reqs........................: 2249    12.080981/s
+     iteration_duration...............: avg=7.26s    min=5.52s    med=7.27s    max=9.17s    p(90)=8.07s    p(95)=8.33s   
+     iterations.......................: 320     1.718948/s
+   ✓ minivora_dashboard_duration_ms...: avg=41.45ms  min=19.61ms  med=32.76ms  max=201.56ms p(90)=72.29ms  p(95)=87.59ms 
+   ✓ minivora_dashboard_error_rate....: 0.00%   0 out of 1920
+     vus..............................: 1       min=1            max=15
+     vus_max..........................: 15      min=15           max=15
+

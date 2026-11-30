@@ -1,0 +1,61 @@
+
+     █ 01_Storefront_Browse
+
+       ✓ home is the live storefront
+       ✓ shop lists a full page of products
+       ✓ product page has an add-to-cart form
+
+     █ 02_Storefront_Search
+
+       ✗ search "احذيه" finds products
+        ↳  0% — ✓ 0 / ✗ 284
+       ✓ search "mug" finds products
+       ✓ search "جلد" finds products
+       ✓ search "leather" finds products
+       ✓ search "bag" finds products
+       ✓ search "فخار" finds products
+
+     █ 03_Cart_And_Checkout
+
+       ✓ add to cart 201
+       ✓ cart holds the item
+       ✓ load_cart: NFR-SEC-17 not publicly cached
+       ✓ checkout form shown
+       ✓ load_checkout: NFR-SEC-17 not publicly cached
+       ✓ lead captured 201
+       ✓ COD order placed 201
+       ✓ order total = subtotal + shipping - discount
+
+     █ 04_SEO_Feeds
+
+       ✓ sitemap lists products
+
+   ✗ checks...............................: 97.04% 9325 out of 9609
+     data_received........................: 144 MB 468 kB/s
+     data_sent............................: 6.4 MB 21 kB/s
+     group_duration.......................: avg=2.33s    min=15.94ms med=1.93s    max=5.89s    p(90)=4.41s    p(95)=4.78s   
+     http_req_blocked.....................: avg=177.16µs min=40.28µs med=155.7µs  max=18.79ms  p(90)=249.12µs p(95)=286.36µs
+     http_req_connecting..................: avg=122.69µs min=26.38µs med=106.49µs max=6.83ms   p(90)=174.11µs p(95)=197.89µs
+     http_req_duration....................: avg=30.53ms  min=11.51ms med=23.54ms  max=224.72ms p(90)=55.19ms  p(95)=69.11ms 
+       { expected_response:true }.........: avg=30.53ms  min=11.51ms med=23.54ms  max=224.72ms p(90)=55.19ms  p(95)=69.11ms 
+   ✓ http_req_failed......................: 0.00%  0 out of 8506
+     http_req_receiving...................: avg=507.77µs min=60.78µs med=476.23µs max=18.96ms  p(90)=663.81µs p(95)=745.3µs 
+     http_req_sending.....................: avg=42.52µs  min=10.28µs med=34.5µs   max=18.52ms  p(90)=65.36µs  p(95)=75.92µs 
+     http_req_tls_handshaking.............: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s      
+     http_req_waiting.....................: avg=29.98ms  min=11.14ms med=22.98ms  max=223.96ms p(90)=54.67ms  p(95)=68.63ms 
+     ✓ { group:::01_Storefront_Browse }...: avg=28.67ms  min=12.43ms med=21.19ms  max=223.96ms p(90)=51.42ms  p(95)=65.75ms 
+     http_reqs............................: 8506   27.579599/s
+     iteration_duration...................: avg=7.5s     min=3.77s   med=7.33s    max=12.49s   p(90)=9.49s    p(95)=10.04s  
+     iterations...........................: 1630   5.285063/s
+   ✓ minivora_429_total...................: 0      0/s
+   ✓ minivora_5xx_rate....................: 0.00%  0 out of 8506
+     minivora_add_to_cart_ms..............: avg=37.46ms  min=19ms    med=30.83ms  max=180.77ms p(90)=60.35ms  p(95)=73.96ms 
+     minivora_checkout_ms.................: avg=40.26ms  min=22.72ms med=34.13ms  max=132.88ms p(90)=61.48ms  p(95)=79.15ms 
+     minivora_orders_placed...............: 157    0.509052/s
+   ✓ minivora_search_duration_ms..........: avg=29.74ms  min=12.99ms med=22.76ms  max=155.81ms p(90)=53.2ms   p(95)=67.03ms 
+   ✗ minivora_search_empty_rate...........: 17.42% 284 out of 1630
+   ✓ minivora_storefront_ttfb_ms..........: avg=28.67ms  min=12.43ms med=21.19ms  max=223.96ms p(90)=51.42ms  p(95)=65.75ms 
+     vus..................................: 1      min=1            max=50
+     vus_max..............................: 50     min=50           max=50
+
+time="2026-11-30T16:10:09Z" level=error msg="thresholds on metrics 'checks, minivora_search_empty_rate' have been crossed"

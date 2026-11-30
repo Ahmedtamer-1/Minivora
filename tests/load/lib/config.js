@@ -99,12 +99,40 @@ export function assertNoPublicCache(res, label) {
     });
 }
 
-/** Sample Arabic & English search queries (FR-CAT-05 Arabic normalization coverage). */
+/**
+ * Search queries the seeded catalog must answer (php artisan db:seed --class=LoadTestCatalogSeeder).
+ * Every one has matching products, so a page with zero results is a failure, not a pass.
+ * The Arabic ones are spelled the way shoppers type: no hamza, ه for ة (FR-CAT-05).
+ */
 export const SEARCH_QUERIES = [
     { locale: 'en', q: 'bag' },
     { locale: 'en', q: 'leather' },
     { locale: 'en', q: 'mug' },
     { locale: 'ar', q: 'فخار' },
-    { locale: 'ar', q: 'احذيه' }, // Tests alef/ta-marbuta normalization (FR-CAT-05)
+    { locale: 'ar', q: 'احذيه' }, // product is named أحذية: needs alef/ta-marbuta normalization (FR-CAT-05)
     { locale: 'ar', q: 'جلد' },
 ];
+
+/** Product page links on a storefront listing, unique. */
+export function productLinks(res) {
+    const body = typeof res.body === 'string' ? res.body : '';
+    return [...new Set(body.match(/href="\/(?:en|ar)\/products\/[^"]+"/g) || [])].map((h) => h.slice(6, -1));
+}
+
+/** True when the page is the real storefront, not the "opening soon" placeholder an unpublished store returns with 200. */
+export function isLiveStorefront(res) {
+    return res.status === 200 && typeof res.body === 'string' && !/Opening soon|قريبًا/.test(res.body) && res.body.includes('mv-');
+}
+
+/** The current (encrypted) XSRF cookie for a URL, from this VU's jar. */
+export function xsrfFromJar(url) {
+    const c = http.cookieJar().cookiesForURL(url)['XSRF-TOKEN'];
+    if (!c || !c[0]) return '';
+    try {
+        return decodeURIComponent(c[0]);
+    } catch (_) {
+        return c[0];
+    }
+}
+
+export const GOVERNORATES = ['cairo', 'giza', 'alexandria', 'aswan', 'luxor', 'dakahlia'];

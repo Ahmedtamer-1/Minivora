@@ -14,8 +14,8 @@ import { appBaseUrl, extractCsrfToken, csrfHeaders, CONFIG } from './lib/config.
  *   Authenticates as seeded store owners (owner0..2@minivora.test) and loads core Inertia
  *   dashboard pages: /dashboard, /products, /orders, /analytics, /finance, /finance/reports.
  *
- * Usage:
- *   k6 run tests/load/load-dashboard-and-api.js
+ * Usage (one source IP per owner, as in real traffic):
+ *   k6 run --local-ips 127.0.0.2-127.0.0.250 tests/load/load-dashboard-and-api.js
  */
 const dashboardDuration = new Trend('minivora_dashboard_duration_ms', true);
 const dashboardErrors = new Rate('minivora_dashboard_error_rate');
@@ -33,6 +33,7 @@ export const options = {
         // SRS NFR-PER-04: Dashboard pages <= 1000 ms at p95
         minivora_dashboard_duration_ms: ['p(95)<1000'],
         minivora_dashboard_error_rate: ['rate<0.01'],
+        http_req_failed: ['rate<0.01'],
         checks: ['rate>0.99'],
     },
 };
@@ -117,10 +118,12 @@ export default function (data) {
                 tags: { endpoint: page.name },
             });
             dashboardDuration.add(res.timings.duration);
-            const signedOut = res.url.endsWith('/login');
-            dashboardErrors.add(res.status >= 400 || signedOut);
+            // Must land on the page asked for (not /login, /verify-email, /onboarding) and render it.
+            const landed = res.url.split('?')[0].endsWith(page.path);
+            const rendered = res.status === 200 && landed && typeof res.body === 'string' && res.body.includes('data-page=');
+            dashboardErrors.add(!rendered);
             check(res, {
-                [`${page.name} returns 200`]: (r) => r.status === 200 && !signedOut,
+                [`${page.name} renders`]: () => rendered,
             });
             sleep(Math.random() * 1.0 + 0.5);
         }
@@ -132,7 +135,8 @@ export default function (data) {
         headers: { Accept: 'application/json' },
         tags: { endpoint: 'api_subdomain_check' },
     });
-    check(apiRes, { 'subdomain API 200 or 429': (r) => r.status === 200 || r.status === 429 });
+    // A 429 is a refusal, not a pass. Run with --local-ips so each owner has their own IP.
+    check(apiRes, { 'subdomain API answers': (r) => r.status === 200 && typeof r.json('available') === 'boolean' });
 
     sleep(1);
 }

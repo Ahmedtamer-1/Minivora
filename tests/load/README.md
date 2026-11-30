@@ -35,6 +35,7 @@ Executable performance testing suite for **Minivora** aligned with **SRS v1.8** 
 composer install && npm install
 npm run build
 php artisan migrate:fresh --seed
+php artisan db:seed --class=LoadTestCatalogSeeder   # 200 bilingual products per live store (SRS §2.4)
 php artisan optimize
 php artisan serve --host=127.0.0.1 --port=8000
 ```
@@ -43,6 +44,15 @@ php artisan serve --host=127.0.0.1 --port=8000
 ---
 
 ## 3. Running the Tests
+
+### One IP per shopper
+Laravel's rate limits are per IP. Run the multi-VU scripts with `--local-ips` so each virtual user
+has its own source address, as real shoppers do; the scripts now count any `429` as a failure:
+```bash
+k6 run --local-ips 127.0.0.2-127.0.0.250 tests/load/load-storefront.js
+```
+k6 also needs the store hosts to resolve: add `127.0.0.1 demo.localhost` (and `nile-crafts`,
+`cairo-leather`) to `/etc/hosts`.
 
 ### Subdomain Mode (default: `http://demo.localhost:8000`)
 ```bash

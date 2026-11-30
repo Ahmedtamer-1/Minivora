@@ -1,0 +1,249 @@
+{
+    "metrics": {
+        "minivora_dashboard_duration_ms": {
+            "avg": 41.45121246666663,
+            "min": 19.612598,
+            "med": 32.7698295,
+            "max": 201.562878,
+            "p(90)": 72.29676720000002,
+            "p(95)": 87.59368479999999,
+            "thresholds": {
+                "p(95)<1000": false
+            }
+        },
+        "checks": {
+            "passes": 2258,
+            "fails": 0,
+            "thresholds": {
+                "rate>0.99": false
+            },
+            "value": 1
+        },
+        "group_duration": {
+            "max": 8147.514952,
+            "p(90)": 7028.625980100001,
+            "p(95)": 7297.140026800001,
+            "avg": 6239.191133753127,
+            "min": 4487.692608,
+            "med": 6245.110551
+        },
+        "iteration_duration": {
+            "avg": 7264.154075865622,
+            "min": 5527.758334,
+            "med": 7272.4589665,
+            "max": 9172.648837,
+            "p(90)": 8076.2009276,
+            "p(95)": 8336.0823839
+        },
+        "data_sent": {
+            "count": 1848148,
+            "rate": 9927.719506315681
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 2249,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_duration{expected_response:true}": {
+            "max": 217.690533,
+            "p(90)": 70.23262120000001,
+            "p(95)": 86.1880878,
+            "avg": 39.12547784170735,
+            "min": 10.180956,
+            "med": 31.384706
+        },
+        "vus_max": {
+            "value": 15,
+            "min": 15,
+            "max": 15
+        },
+        "iterations": {
+            "count": 320,
+            "rate": 1.718947964135458
+        },
+        "http_req_receiving": {
+            "min": 0.270556,
+            "med": 0.715798,
+            "max": 4.291269,
+            "p(90)": 1.0567756000000001,
+            "p(95)": 1.354086,
+            "avg": 0.7798847541129398
+        },
+        "vus": {
+            "max": 15,
+            "value": 1,
+            "min": 1
+        },
+        "http_req_blocked": {
+            "med": 0.223368,
+            "max": 3.50034,
+            "p(90)": 0.3180642,
+            "p(95)": 0.36059519999999995,
+            "avg": 0.24069127256558454,
+            "min": 0.068226
+        },
+        "http_reqs": {
+            "count": 2249,
+            "rate": 12.080981160439515
+        },
+        "http_req_sending": {
+            "avg": 0.04984580524677635,
+            "min": 0.011013,
+            "med": 0.048259,
+            "max": 0.30592,
+            "p(90)": 0.0758452,
+            "p(95)": 0.08603539999999998
+        },
+        "data_received": {
+            "count": 295744387,
+            "rate": 1588653.7873066843
+        },
+        "minivora_dashboard_error_rate": {
+            "passes": 0,
+            "fails": 1920,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_waiting": {
+            "p(95)": 85.44917919999999,
+            "avg": 38.29574728234784,
+            "min": 9.648221,
+            "med": 30.563954,
+            "max": 216.766022,
+            "p(90)": 68.7796464
+        },
+        "http_req_duration": {
+            "avg": 39.12547784170735,
+            "min": 10.180956,
+            "med": 31.384706,
+            "max": 217.690533,
+            "p(90)": 70.23262120000001,
+            "p(95)": 86.1880878
+        },
+        "http_req_connecting": {
+            "p(90)": 0.2179596,
+            "p(95)": 0.24847799999999992,
+            "avg": 0.16081214361938623,
+            "min": 0.037179,
+            "med": 0.144719,
+            "max": 3.128346
+        },
+        "http_req_tls_handshaking": {
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0
+        }
+    },
+    "setup_data": {
+        "sessions": {
+            "owner0@minivora.test": {
+                "XSRF-TOKEN": "eyJpdiI6IkJYRGtIN3RWLzRnZkE5VWNFU2txTUE9PSIsInZhbHVlIjoiMExYa2k4L1dHMUpOSGV1dldBVHdteTlJVUNKL2hLR3JvdUxsSGIvbDRBU0tUVXJnV3N2bEJFaGZ1VFVCK1U3ZEpNQ0RYazlERW5pNDVPdDNGYlZpN2ZLK0NuV1V1QVNJaEdWOHN5bUxWRFB4RFJPbzBiQWp5bTN6UCtpa3FPOTYiLCJtYWMiOiIxMmNjNGQ2NzMzZDU3N2I0Y2I4YWNmMjgzNmFhYTE5NDI1YWQwMzM0OWI2NGQzMzkyYmJmZGM5ODQ1NTMzYjU4IiwidGFnIjoiIn0%3D",
+                "minivora_session": "eyJpdiI6ImU3cm1VQ2h3YXZhQ3pvakFmOWFUZHc9PSIsInZhbHVlIjoia0Vja0hmRkJUbUNjUmFvWTdiREZKZDM3dkU3Ry9meUpzNlhRb0ZpdU9VNVpnNlV6MHh5UTdnU3lxZmd2dlV4YkR0M1lUMlVxTm5rbDFjRWxJZlVOajM5QTJTTFlFSUY3OGJKWHRHQmhvamxoY1AwSjhuWHNociswMEZrWklGMmwiLCJtYWMiOiIwYmM3MjQ0Zjk4NTBjZDc1ZDQyOTg2ZDhkNzdiYzk1YWYwYjgxYjIxODlmMmQzMGU0MjliNTkzNGVhODM3NmExIiwidGFnIjoiIn0%3D"
+            },
+            "owner1@minivora.test": {
+                "XSRF-TOKEN": "eyJpdiI6Im5GZmNrakVlSWpvNE8wWEk3RW5IZlE9PSIsInZhbHVlIjoiNFJsd3N3VXNaS1hreGxFdGJuekJnT1pLeFdBa0lheUw2VUNLaFlqbG82My9jVGllbVpuRmVRUE14dlFtQU1mWlY0UGFJbnI4cVBUQXYyVDN2QlpDalFxblkyMkI2OWxrV0R2OHFNVy90elN6WG1jeEZ2K1JmWkpjd2pkbDh6cTkiLCJtYWMiOiJiNTQ4NDRhNjFjZDYwZDI4OGM2ZWNhZjViNWVhNjE5NzkwNmJiNDA0MTUxYTNiNTNhYjlhMmRkMzY1MzQyNzI2IiwidGFnIjoiIn0%3D",
+                "minivora_session": "eyJpdiI6ImlheDJlT0ViNlJ6ZWpaa0xjTFllaHc9PSIsInZhbHVlIjoiN1lvU1BQaW9CQzVXZVBRckNuamtkNGlrWCtBNTI4R256c3MvcG5EYTdkM2M0aVJlcFFXT2JwNWw2aGhFbkMxamt3Z3ovdXJUY3ltMkxId094ejZ3L2xpQXZGdGpWWGQ2V01URGRJVGliNllZQWFvOU9pc1ZzRmdHa20xNThiL0QiLCJtYWMiOiI0NTNkZWYyMDM2MWUxODBjMTc3M2ZmZDMxZTQ0ZmQ3ZjFhY2M5MDI4NDk4MmJlMmIzMWYwMzk1ZDFmNGFkNmZmIiwidGFnIjoiIn0%3D"
+            },
+            "owner2@minivora.test": {
+                "XSRF-TOKEN": "eyJpdiI6ImlGeFJzdHc0NHBmVGZ1N1Qwa2VQS1E9PSIsInZhbHVlIjoidndyR2pQMFBaUmpVU1RkODZ4bUt5c1l1VmtYVWJQcytTeStEdG5ZUWpuY0dIUW9RRFlEWVY1Si9FSXNpOHB0YlR2ZEMyVU9jdU9wbzB3VXlpUll6NGNjOTNXcmJhMlVJNWxCcjBLSjZXRkQrNUR2V2VrUnB3eS9qUlVQVm9iWXYiLCJtYWMiOiIzOTcxMDg1YjQwMWQ1ZTVkNDI3MzkzODUzYjU1ZTA0ZTI3ZDVjNmFmZDBlZjJiNWZkODkyZjFmZTE0OGFhMDViIiwidGFnIjoiIn0%3D",
+                "minivora_session": "eyJpdiI6Imt1TURSdnY0MHpQSVhvNDhTYTdpa1E9PSIsInZhbHVlIjoicUZNK3Y2YlR2N212eTlkbGZTM2VnU0dUS08xdWtrMjNEc2dQNFBFVVVxODBXUE1EbmJtdG4vU21IODNCdzNjV05CVTcxTTRjZHR0WitxWEszMkRURFBxTm9mdkVOVlhmU2FqYmhWdmlkODhzUmdUb0Z0d1Nrd0tCRlczQ1BOTHAiLCJtYWMiOiI2NmU1NDYyZDhlM2ExNDY0YTZkMmVkZTJjZmRjMWZjNzJhZWY1NGVjYWI0ZTIwOTkzYjYzYzQ0N2RmMDIyNGE4IiwidGFnIjoiIn0%3D"
+            }
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "setup": {
+                "name": "setup",
+                "path": "::setup",
+                "id": "5c0f8025f7e0b6654089e5b00e950f1a",
+                "groups": {},
+                "checks": {
+                        "owner login succeeded": {
+                            "name": "owner login succeeded",
+                            "path": "::setup::owner login succeeded",
+                            "id": "de281e1b4ed778de07fa81ea6aa1cab0",
+                            "passes": 3,
+                            "fails": 0
+                        }
+                    }
+            },
+            "Authenticated_Dashboard_Pages": {
+                "groups": {},
+                "checks": {
+                        "dashboard_home renders": {
+                            "name": "dashboard_home renders",
+                            "path": "::Authenticated_Dashboard_Pages::dashboard_home renders",
+                            "id": "40eef3518c41a2ddf99e3623d77942a7",
+                            "passes": 320,
+                            "fails": 0
+                        },
+                        "dashboard_products renders": {
+                            "name": "dashboard_products renders",
+                            "path": "::Authenticated_Dashboard_Pages::dashboard_products renders",
+                            "id": "6633512dbabaf470d2e57f70bb45e919",
+                            "passes": 320,
+                            "fails": 0
+                        },
+                        "dashboard_orders renders": {
+                            "name": "dashboard_orders renders",
+                            "path": "::Authenticated_Dashboard_Pages::dashboard_orders renders",
+                            "id": "cac2890c16b2bd2fa851c418c6a6cd1a",
+                            "passes": 320,
+                            "fails": 0
+                        },
+                        "dashboard_analytics renders": {
+                            "fails": 0,
+                            "name": "dashboard_analytics renders",
+                            "path": "::Authenticated_Dashboard_Pages::dashboard_analytics renders",
+                            "id": "5b8e6e82a8f2ae2cb6eb0137ef4715fd",
+                            "passes": 320
+                        },
+                        "dashboard_finance renders": {
+                            "id": "487039ea51572116d01256e6123a5a94",
+                            "passes": 320,
+                            "fails": 0,
+                            "name": "dashboard_finance renders",
+                            "path": "::Authenticated_Dashboard_Pages::dashboard_finance renders"
+                        },
+                        "dashboard_finance_reports renders": {
+                            "fails": 0,
+                            "name": "dashboard_finance_reports renders",
+                            "path": "::Authenticated_Dashboard_Pages::dashboard_finance_reports renders",
+                            "id": "c95208f5d0094cb6fddec5f4594aa29b",
+                            "passes": 320
+                        }
+                    },
+                "name": "Authenticated_Dashboard_Pages",
+                "path": "::Authenticated_Dashboard_Pages",
+                "id": "ce09cd201e7e99d2e48b9999d43cdc1f"
+            }
+        },
+        "checks": {
+            "owner session available": {
+                "id": "ad0beca57397d45432d57a8d3f91f61c",
+                "passes": 15,
+                "fails": 0,
+                "name": "owner session available",
+                "path": "::owner session available"
+            },
+            "subdomain API answers": {
+                "path": "::subdomain API answers",
+                "id": "6cd43a1c10a30c211e434b77a83d581a",
+                "passes": 320,
+                "fails": 0,
+                "name": "subdomain API answers"
+            }
+        }
+    }
+}
