@@ -23,3 +23,6 @@ Thumbs.db
 /test-results
 /playwright-report
 /storage/framework/testing
+
+# Selenium (Maven) build output and reports
+/selenium-tests/target/
