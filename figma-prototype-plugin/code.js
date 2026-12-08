@@ -38,27 +38,37 @@ const SETTINGS = { Account:"G4","Accessibility and display":"G5",Notifications:"
 // 5) Customer account menu
 const ACCOUNT = { "My orders":"I6", "Sign out":"B1" };
 
+// Two reaction shapes: the full one, and a minimal one used if Figma rejects the first.
 const click = dest => ({
   trigger: { type: "ON_CLICK" },
   actions: [{ type: "NODE", destinationId: dest, navigation: "NAVIGATE",
-    transition: { type: "DISSOLVE", easing: { type: "EASE_OUT" }, duration: 0.2 },
-    preserveScrollPosition: false }]
+    transition: { type: "DISSOLVE", easing: { type: "EASE_OUT" }, duration: 0.2 } }]
 });
+const clickPlain = dest => ({
+  trigger: { type: "ON_CLICK" },
+  actions: [{ type: "NODE", destinationId: dest, navigation: "NAVIGATE", transition: null }]
+});
+async function setR(node, r) {
+  if (typeof node.setReactionsAsync === "function") await node.setReactionsAsync(r);
+  else node.reactions = r;
+}
 
 let done = 0; const problems = [];
 async function link(node, code) {
   const dest = F[code];
   if (!node || !dest) { problems.push((node ? node.name : "missing node") + " → " + code); return; }
-  try {
-    const r = [click(dest)];
-    if (typeof node.setReactionsAsync === "function") await node.setReactionsAsync(r); else node.reactions = r;
-    done++;
-  } catch (e) { problems.push(node.name + " → " + code + ": " + e.message); }
+  try { await setR(node, [click(dest)]); done++; }
+  catch (e1) {
+    try { await setR(node, [clickPlain(dest)]); done++; }
+    catch (e2) { problems.push(node.name + " → " + code + ": " + (e2 && e2.message || e2)); }
+  }
 }
 
-(async () => {
+async function main() {
   const page = await figma.getNodeByIdAsync(PAGE_ID);
+  if (!page) throw new Error('Page "Website · Prototype" not found. Open the MiniVora file first.');
   await figma.setCurrentPageAsync(page);
+  figma.notify("Minivora: adding prototype links…", { timeout: 3000 });
 
   for (const [id, code] of LINKS) await link(await figma.getNodeByIdAsync(id), code);
 
@@ -100,6 +110,12 @@ async function link(node, code) {
   const markers = await figma.getNodeByIdAsync("279:900");
   if (markers) markers.visible = false;
 
-  if (problems.length) console.log(problems.join("\n"));
+  if (problems.length) console.log("Minivora skipped:\n" + problems.join("\n"));
+  if (done === 0) throw new Error("No links could be added. First problem: " + (problems[0] || "none"));
   figma.closePlugin(`Linked ${done} elements` + (problems.length ? ` · ${problems.length} skipped (see console)` : "") + ". Pink markers hidden.");
-})();
+}
+
+main().catch(e => {
+  console.error(e);
+  figma.closePlugin("Minivora plugin error: " + (e && e.message || e));
+});
